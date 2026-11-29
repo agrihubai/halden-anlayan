@@ -1,8 +1,8 @@
 {
- "tarih": "2026-11-18",
+ "tarih": "2026-11-19",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/d7f5f1f2-99c5-4862-92f3-8a94eae53b72_18.11.2026.pdf",
-  "PdfDate": "18.11.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/acac8825-e675-47ca-9576-5ebf229ab11f_19.11.2026.pdf",
+  "PdfDate": "19.11.2026"
  },
  "satir": [
   {
@@ -65,9 +65,9 @@
    "tur": "SEBZE",
    "v": "Brokoli",
    "u": "KG",
-   "lo": 25.0,
-   "hi": 50.0,
-   "avg": 37.5
+   "lo": 40.0,
+   "hi": 80.0,
+   "avg": 60.0
   },
   {
    "tur": "SEBZE",
@@ -153,9 +153,9 @@
    "tur": "SEBZE",
    "v": "Ispanak",
    "u": "KG",
-   "lo": 20.0,
-   "hi": 50.0,
-   "avg": 35.0
+   "lo": 30.0,
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
@@ -241,9 +241,9 @@
    "tur": "SEBZE",
    "v": "Marul (Aysberk)",
    "u": "ADET",
-   "lo": 25.0,
-   "hi": 50.0,
-   "avg": 37.5
+   "lo": 30.0,
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
@@ -474,8 +474,8 @@
    "v": "Çilek",
    "u": "KG",
    "lo": 350.0,
-   "hi": 600.0,
-   "avg": 475.0
+   "hi": 550.0,
+   "avg": 450.0
   },
   {
    "tur": "MEYVE",
@@ -530,8 +530,8 @@
    "v": "Mandalina",
    "u": "KG",
    "lo": 18.0,
-   "hi": 30.0,
-   "avg": 24.0
+   "hi": 40.0,
+   "avg": 29.0
   },
   {
    "tur": "MEYVE",
@@ -546,16 +546,16 @@
    "v": "Muz (Yerli)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 73.0,
-   "avg": 56.5
+   "hi": 75.0,
+   "avg": 57.5
   },
   {
    "tur": "MEYVE",
    "v": "Portakal (Sıkmalık)",
    "u": "KG",
-   "lo": 20.0,
-   "hi": 40.0,
-   "avg": 30.0
+   "lo": 15.0,
+   "hi": 35.0,
+   "avg": 25.0
   },
   {
    "tur": "MEYVE",
@@ -578,8 +578,8 @@
    "v": "Portakal (Meyvelik)",
    "u": "KG",
    "lo": 20.0,
-   "hi": 45.0,
-   "avg": 32.5
+   "hi": 40.0,
+   "avg": 30.0
   },
   {
    "tur": "İTHAL",
