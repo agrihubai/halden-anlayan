@@ -1,11 +1,6 @@
 {
  "products": [],
- "productStages": [
-  "Ex-packaging station price",
-  "Farmgate price",
-  "Retail buying price",
-  "Retail selling price"
- ],
+ "productStages": [],
  "varieties": [
   "Apples - All types and varieties",
   "Apples - Boskoop",

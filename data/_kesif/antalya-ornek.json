@@ -1,8 +1,8 @@
 {
- "tarih": "2026-11-19",
+ "tarih": "2026-11-20",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/acac8825-e675-47ca-9576-5ebf229ab11f_19.11.2026.pdf",
-  "PdfDate": "19.11.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/eb96d82e-28e6-48d3-9ac9-248de5123f62_20.11.2026.pdf",
+  "PdfDate": "20.11.2026"
  },
  "satir": [
   {
@@ -130,8 +130,8 @@
    "v": "Havuç (Beypazarı)",
    "u": "KG",
    "lo": 10.0,
-   "hi": 20.0,
-   "avg": 15.0
+   "hi": 18.0,
+   "avg": 14.0
   },
   {
    "tur": "SEBZE",
@@ -202,8 +202,8 @@
    "v": "KuzuKulağı",
    "u": "BAĞ",
    "lo": 5.0,
-   "hi": 15.0,
-   "avg": 10.0
+   "hi": 13.0,
+   "avg": 9.0
   },
   {
    "tur": "SEBZE",
@@ -242,24 +242,24 @@
    "v": "Marul (Aysberk)",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "hi": 55.0,
+   "avg": 42.5
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Düz)",
    "u": "ADET",
    "lo": 18.0,
-   "hi": 28.0,
-   "avg": 23.0
+   "hi": 34.0,
+   "avg": 26.0
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Kıvırcık)",
    "u": "ADET",
    "lo": 18.0,
-   "hi": 30.0,
-   "avg": 24.0
+   "hi": 34.0,
+   "avg": 26.0
   },
   {
    "tur": "SEBZE",
@@ -362,8 +362,8 @@
    "v": "Semizotu",
    "u": "BAĞ",
    "lo": 8.0,
-   "hi": 13.0,
-   "avg": 10.5
+   "hi": 15.0,
+   "avg": 11.5
   },
   {
    "tur": "SEBZE",
@@ -402,16 +402,16 @@
    "v": "Tere",
    "u": "BAĞ",
    "lo": 7.0,
-   "hi": 12.0,
-   "avg": 9.5
+   "hi": 15.0,
+   "avg": 11.0
   },
   {
    "tur": "SEBZE",
    "v": "Tere (Su)",
    "u": "BAĞ",
    "lo": 7.0,
-   "hi": 12.0,
-   "avg": 9.5
+   "hi": 15.0,
+   "avg": 11.0
   },
   {
    "tur": "SEBZE",
@@ -474,8 +474,8 @@
    "v": "Çilek",
    "u": "KG",
    "lo": 350.0,
-   "hi": 550.0,
-   "avg": 450.0
+   "hi": 600.0,
+   "avg": 475.0
   },
   {
    "tur": "MEYVE",
