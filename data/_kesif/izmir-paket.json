@@ -22,8 +22,8 @@
     "mimetype": null,
     "cache_url": null,
     "tracking_summary": {
-     "total": 699,
-     "recent": 8
+     "total": 700,
+     "recent": 9
     },
     "hash": "",
     "description": "Güncel sebze ve meyve hal fiyatları bilgisini içeren web sayfası.",
@@ -48,8 +48,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 82,
-     "recent": 2
+     "total": 83,
+     "recent": 1
     },
     "hash": "",
     "description": "2006 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -412,8 +412,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 70,
-     "recent": 3
+     "total": 71,
+     "recent": 1
     },
     "hash": "",
     "description": "2020 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -438,8 +438,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 69,
-     "recent": 3
+     "total": 70,
+     "recent": 1
     },
     "hash": "",
     "description": "2021 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -464,8 +464,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 186,
-     "recent": 3
+     "total": 187,
+     "recent": 1
     },
     "hash": "",
     "description": "2022 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -516,8 +516,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 158,
-     "recent": 1
+     "total": 159,
+     "recent": 2
     },
     "hash": "",
     "description": "2024 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -542,6 +542,6 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 48,
+     "total": 50,
      "recent": 3
     },
