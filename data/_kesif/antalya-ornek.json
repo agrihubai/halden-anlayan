@@ -1,8 +1,8 @@
 {
- "tarih": "2026-11-20",
+ "tarih": "2026-11-21",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/eb96d82e-28e6-48d3-9ac9-248de5123f62_20.11.2026.pdf",
-  "PdfDate": "20.11.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/65432abb-6179-4963-9853-8f6894885ce8_21.11.2026.pdf",
+  "PdfDate": "21.11.2026"
  },
  "satir": [
   {
@@ -90,8 +90,8 @@
    "v": "Domates",
    "u": "KG",
    "lo": 25.0,
-   "hi": 55.0,
-   "avg": 40.0
+   "hi": 50.0,
+   "avg": 37.5
   },
   {
    "tur": "SEBZE",
@@ -138,16 +138,16 @@
    "v": "Hıyar",
    "u": "KG",
    "lo": 40.0,
-   "hi": 75.0,
-   "avg": 57.5
+   "hi": 70.0,
+   "avg": 55.0
   },
   {
    "tur": "SEBZE",
    "v": "Hıyar (Silorpaket)",
    "u": "KG",
    "lo": 45.0,
-   "hi": 80.0,
-   "avg": 62.5
+   "hi": 75.0,
+   "avg": 60.0
   },
   {
    "tur": "SEBZE",
@@ -188,14 +188,6 @@
    "lo": 20.0,
    "hi": 35.0,
    "avg": 27.5
-  },
-  {
-   "tur": "SEBZE",
-   "v": "Kereviz",
-   "u": "KG",
-   "lo": 25.0,
-   "hi": 40.0,
-   "avg": 32.5
   },
   {
    "tur": "SEBZE",
@@ -474,8 +466,8 @@
    "v": "Çilek",
    "u": "KG",
    "lo": 350.0,
-   "hi": 600.0,
-   "avg": 475.0
+   "hi": 550.0,
+   "avg": 450.0
   },
   {
    "tur": "MEYVE",
@@ -588,14 +580,6 @@
    "lo": 250.0,
    "hi": 500.0,
    "avg": 375.0
-  },
-  {
-   "tur": "İTHAL",
-   "v": "Ahududu",
-   "u": "KG",
-   "lo": 1200.0,
-   "hi": 2500.0,
-   "avg": 1850.0
   },
   {
    "tur": "İTHAL",
