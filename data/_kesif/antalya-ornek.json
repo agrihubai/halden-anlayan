@@ -1,8 +1,8 @@
 {
- "tarih": "2026-11-21",
+ "tarih": "2026-11-23",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/65432abb-6179-4963-9853-8f6894885ce8_21.11.2026.pdf",
-  "PdfDate": "21.11.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/b98b57c1-68f6-43ba-81a8-f6e7b324df89_23.11.2026.pdf",
+  "PdfDate": "23.11.2026"
  },
  "satir": [
   {
@@ -65,9 +65,9 @@
    "tur": "SEBZE",
    "v": "Brokoli",
    "u": "KG",
-   "lo": 40.0,
-   "hi": 80.0,
-   "avg": 60.0
+   "lo": 30.0,
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
@@ -186,8 +186,16 @@
    "v": "Karnabahar",
    "u": "KG",
    "lo": 20.0,
-   "hi": 35.0,
-   "avg": 27.5
+   "hi": 50.0,
+   "avg": 35.0
+  },
+  {
+   "tur": "SEBZE",
+   "v": "Kereviz",
+   "u": "KG",
+   "lo": 25.0,
+   "hi": 40.0,
+   "avg": 32.5
   },
   {
    "tur": "SEBZE",
@@ -218,8 +226,8 @@
    "v": "Mısır",
    "u": "ADET",
    "lo": 12.0,
-   "hi": 22.0,
-   "avg": 17.0
+   "hi": 20.0,
+   "avg": 16.0
   },
   {
    "tur": "SEBZE",
@@ -234,24 +242,24 @@
    "v": "Marul (Aysberk)",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 55.0,
-   "avg": 42.5
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Düz)",
    "u": "ADET",
-   "lo": 18.0,
-   "hi": 34.0,
-   "avg": 26.0
+   "lo": 20.0,
+   "hi": 40.0,
+   "avg": 30.0
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Kıvırcık)",
    "u": "ADET",
-   "lo": 18.0,
-   "hi": 34.0,
-   "avg": 26.0
+   "lo": 20.0,
+   "hi": 40.0,
+   "avg": 30.0
   },
   {
    "tur": "SEBZE",
@@ -465,9 +473,9 @@
    "tur": "MEYVE",
    "v": "Çilek",
    "u": "KG",
-   "lo": 350.0,
-   "hi": 550.0,
-   "avg": 450.0
+   "lo": 200.0,
+   "hi": 500.0,
+   "avg": 350.0
   },
   {
    "tur": "MEYVE",
@@ -513,9 +521,9 @@
    "tur": "MEYVE",
    "v": "Limon",
    "u": "KG",
-   "lo": 15.0,
+   "lo": 5.0,
    "hi": 25.0,
-   "avg": 20.0
+   "avg": 15.0
   },
   {
    "tur": "MEYVE",
@@ -530,8 +538,8 @@
    "v": "Nar",
    "u": "KG",
    "lo": 40.0,
-   "hi": 85.0,
-   "avg": 62.5
+   "hi": 100.0,
+   "avg": 70.0
   },
   {
    "tur": "MEYVE",
@@ -578,24 +586,32 @@
    "v": "Altınçilek (Gooseberry)",
    "u": "KG",
    "lo": 250.0,
-   "hi": 500.0,
-   "avg": 375.0
+   "hi": 600.0,
+   "avg": 425.0
+  },
+  {
+   "tur": "İTHAL",
+   "v": "Ahududu",
+   "u": "KG",
+   "lo": 1200.0,
+   "hi": 2300.0,
+   "avg": 1750.0
   },
   {
    "tur": "İTHAL",
    "v": "Böğürtlen",
    "u": "KG",
    "lo": 1000.0,
-   "hi": 2800.0,
-   "avg": 1900.0
+   "hi": 2500.0,
+   "avg": 1750.0
   },
   {
    "tur": "İTHAL",
    "v": "Ananas",
    "u": "ADET",
-   "lo": 100.0,
-   "hi": 140.0,
-   "avg": 120.0
+   "lo": 60.0,
+   "hi": 120.0,
+   "avg": 90.0
   },
   {
    "tur": "İTHAL",
@@ -610,8 +626,8 @@
    "v": "BlueBerry",
    "u": "KG",
    "lo": 500.0,
-   "hi": 960.0,
-   "avg": 730.0
+   "hi": 1000.0,
+   "avg": 750.0
   },
   {
    "tur": "İTHAL",
@@ -626,8 +642,8 @@
    "v": "Lime Limon",
    "u": "KG",
    "lo": 160.0,
-   "hi": 290.0,
-   "avg": 225.0
+   "hi": 350.0,
+   "avg": 255.0
   },
   {
    "tur": "İTHAL",
