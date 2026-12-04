@@ -1,8 +1,8 @@
 {
- "tarih": "2026-11-23",
+ "tarih": "2026-11-24",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/b98b57c1-68f6-43ba-81a8-f6e7b324df89_23.11.2026.pdf",
-  "PdfDate": "23.11.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/b3989b0e-00ce-49aa-8c32-6a9984744a01_24.11.2026.pdf",
+  "PdfDate": "24.11.2026"
  },
  "satir": [
   {
@@ -82,8 +82,8 @@
    "v": "Domates(Çeri)",
    "u": "KG",
    "lo": 80.0,
-   "hi": 150.0,
-   "avg": 115.0
+   "hi": 140.0,
+   "avg": 110.0
   },
   {
    "tur": "SEBZE",
@@ -154,8 +154,8 @@
    "v": "Ispanak",
    "u": "KG",
    "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "hi": 50.0,
+   "avg": 40.0
   },
   {
    "tur": "SEBZE",
@@ -186,8 +186,8 @@
    "v": "Karnabahar",
    "u": "KG",
    "lo": 20.0,
-   "hi": 50.0,
-   "avg": 35.0
+   "hi": 40.0,
+   "avg": 30.0
   },
   {
    "tur": "SEBZE",
@@ -442,8 +442,8 @@
    "v": "Armut (Santamariya)",
    "u": "KG",
    "lo": 30.0,
-   "hi": 65.0,
-   "avg": 47.5
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "MEYVE",
@@ -474,8 +474,8 @@
    "v": "Çilek",
    "u": "KG",
    "lo": 200.0,
-   "hi": 500.0,
-   "avg": 350.0
+   "hi": 450.0,
+   "avg": 325.0
   },
   {
    "tur": "MEYVE",
