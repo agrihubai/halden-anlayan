@@ -1,25 +1,25 @@
 {
- "guncelleme": "2026-12-04T15:00+00:00",
+ "guncelleme": "2026-12-04T22:35+00:00",
  "kaynaklar": {
   "kur": {
    "durum": "tamam",
    "kayit": 5357,
-   "sure_sn": 2
+   "sure_sn": 3
   },
   "izmir": {
    "durum": "tamam",
-   "kayit": 28989,
-   "sure_sn": 20
+   "kayit": 28904,
+   "sure_sn": 19
   },
   "antalya": {
    "durum": "tamam",
    "kayit": 11039,
-   "sure_sn": 47
+   "sure_sn": 48
   },
   "gazipasa": {
    "durum": "hata",
    "mesaj": "Gazipaşa: liste tarihi okunamadı ya da beklenmedik (None); kaydedilmedi",
-   "sure_sn": 1
+   "sure_sn": 0
   },
   "atb": {
    "durum": "hata",
@@ -34,17 +34,17 @@
   "mercamadrid": {
    "durum": "tamam",
    "kayit": 149006,
-   "sure_sn": 135
+   "sure_sn": 129
   },
   "hks": {
    "durum": "tamam",
    "kayit": 1194244,
-   "sure_sn": 87
+   "sure_sn": 91
   },
   "ispanya": {
    "durum": "tamam",
    "kayit": 61328,
-   "sure_sn": 156
+   "sure_sn": 121
   }
  }
 }

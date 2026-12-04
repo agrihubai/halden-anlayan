@@ -1,5 +1,5 @@
 {
- "BultenTarihi": "2026-11-30T00:00:00",
+ "BultenTarihi": "2026-12-01T00:00:00",
  "HalFiyatListesi": [
   {
    "OrtalamaUcret": 125,
@@ -223,30 +223,17 @@
    "Gorsel": "ee709a33-f4f3-4954-a560-0dc28f8a0501.jpg"
   },
   {
-   "OrtalamaUcret": 325,
+   "OrtalamaUcret": 375,
    "MalAdi": "CILEK",
    "Birim": "KG",
    "AsgariUcret": 250,
-   "AzamiUcret": 400,
+   "AzamiUcret": 500,
    "MalId": 5,
    "tarih": null,
    "HalTuru": 1,
    "MalTipId": 2,
    "MalTipAdi": "MEYVE",
    "Gorsel": "695313ad-e713-45dc-85ba-2d4ce994fe3b.jpg"
-  },
-  {
-   "OrtalamaUcret": 15,
-   "MalAdi": "DARI(ADET)",
-   "Birim": "ADET",
-   "AsgariUcret": 10,
-   "AzamiUcret": 20,
-   "MalId": 130,
-   "tarih": null,
-   "HalTuru": 1,
-   "MalTipId": 2,
-   "MalTipAdi": "MEYVE",
-   "Gorsel": "05837234-4f7e-4381-9de2-9fd287f1463b.jpg"
   },
   {
    "OrtalamaUcret": 12.5,
@@ -283,4 +270,17 @@
    "MalId": 161,
    "tarih": null,
    "HalTuru": 1,
-   "Ma
+   "MalTipId": 1,
+   "MalTipAdi": "SEBZE",
+   "Gorsel": "74b6acf4-7c59-4076-9c26-0b80ccbf7ddc.jpg"
+  },
+  {
+   "OrtalamaUcret": 82.5,
+   "MalAdi": "DOMATES CHERRY",
+   "Birim": "KG",
+   "AsgariUcret": 65,
+   "AzamiUcret": 100,
+   "MalId": 222,
+   "tarih": null,
+   "HalTuru": 1,
+ 
