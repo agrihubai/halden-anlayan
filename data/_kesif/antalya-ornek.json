@@ -1,8 +1,8 @@
 {
- "tarih": "2026-11-24",
+ "tarih": "2026-11-25",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/b3989b0e-00ce-49aa-8c32-6a9984744a01_24.11.2026.pdf",
-  "PdfDate": "24.11.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/a38858f9-76f8-489e-9305-9a3e630a64d8_25.11.2026.pdf",
+  "PdfDate": "25.11.2026"
  },
  "satir": [
   {
@@ -82,8 +82,8 @@
    "v": "Domates(Çeri)",
    "u": "KG",
    "lo": 80.0,
-   "hi": 140.0,
-   "avg": 110.0
+   "hi": 120.0,
+   "avg": 100.0
   },
   {
    "tur": "SEBZE",
@@ -169,9 +169,9 @@
    "tur": "SEBZE",
    "v": "Kabak (Sakız)",
    "u": "KG",
-   "lo": 20.0,
-   "hi": 60.0,
-   "avg": 40.0
+   "lo": 30.0,
+   "hi": 65.0,
+   "avg": 47.5
   },
   {
    "tur": "SEBZE",
@@ -185,9 +185,9 @@
    "tur": "SEBZE",
    "v": "Karnabahar",
    "u": "KG",
-   "lo": 20.0,
-   "hi": 40.0,
-   "avg": 30.0
+   "lo": 15.0,
+   "hi": 25.0,
+   "avg": 20.0
   },
   {
    "tur": "SEBZE",
@@ -210,8 +210,8 @@
    "v": "Lahana (Beyaz)",
    "u": "KG",
    "lo": 10.0,
-   "hi": 18.0,
-   "avg": 14.0
+   "hi": 15.0,
+   "avg": 12.5
   },
   {
    "tur": "SEBZE",
@@ -314,16 +314,16 @@
    "v": "Patlıcan",
    "u": "KG",
    "lo": 25.0,
-   "hi": 55.0,
-   "avg": 40.0
+   "hi": 60.0,
+   "avg": 42.5
   },
   {
    "tur": "SEBZE",
    "v": "Patlıcan (Topak)",
    "u": "KG",
    "lo": 30.0,
-   "hi": 50.0,
-   "avg": 40.0
+   "hi": 55.0,
+   "avg": 42.5
   },
   {
    "tur": "SEBZE",
