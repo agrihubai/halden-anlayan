@@ -1,8 +1,8 @@
 {
- "tarih": "2026-11-25",
+ "tarih": "2026-11-26",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/a38858f9-76f8-489e-9305-9a3e630a64d8_25.11.2026.pdf",
-  "PdfDate": "25.11.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/e14b11c3-d6d6-4e89-afe7-136e88e27102_26.11.2026.pdf",
+  "PdfDate": "26.11.2026"
  },
  "satir": [
   {
@@ -66,8 +66,8 @@
    "v": "Brokoli",
    "u": "KG",
    "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "hi": 70.0,
+   "avg": 50.0
   },
   {
    "tur": "SEBZE",
@@ -81,9 +81,9 @@
    "tur": "SEBZE",
    "v": "Domates(Çeri)",
    "u": "KG",
-   "lo": 80.0,
-   "hi": 120.0,
-   "avg": 100.0
+   "lo": 60.0,
+   "hi": 110.0,
+   "avg": 85.0
   },
   {
    "tur": "SEBZE",
@@ -122,8 +122,8 @@
    "v": "Fesleğen",
    "u": "KG",
    "lo": 8.0,
-   "hi": 12.0,
-   "avg": 10.0
+   "hi": 13.0,
+   "avg": 10.5
   },
   {
    "tur": "SEBZE",
@@ -185,9 +185,9 @@
    "tur": "SEBZE",
    "v": "Karnabahar",
    "u": "KG",
-   "lo": 15.0,
-   "hi": 25.0,
-   "avg": 20.0
+   "lo": 20.0,
+   "hi": 40.0,
+   "avg": 30.0
   },
   {
    "tur": "SEBZE",
@@ -234,32 +234,32 @@
    "v": "Mantar",
    "u": "KG",
    "lo": 80.0,
-   "hi": 130.0,
-   "avg": 105.0
+   "hi": 120.0,
+   "avg": 100.0
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Aysberk)",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "hi": 55.0,
+   "avg": 42.5
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Düz)",
    "u": "ADET",
    "lo": 20.0,
-   "hi": 40.0,
-   "avg": 30.0
+   "hi": 38.0,
+   "avg": 29.0
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Kıvırcık)",
    "u": "ADET",
    "lo": 20.0,
-   "hi": 40.0,
-   "avg": 30.0
+   "hi": 42.0,
+   "avg": 31.0
   },
   {
    "tur": "SEBZE",
@@ -338,16 +338,16 @@
    "v": "Pırasa",
    "u": "KG",
    "lo": 20.0,
-   "hi": 45.0,
-   "avg": 32.5
+   "hi": 50.0,
+   "avg": 35.0
   },
   {
    "tur": "SEBZE",
    "v": "Roka",
    "u": "BAĞ",
    "lo": 8.0,
-   "hi": 12.0,
-   "avg": 10.0
+   "hi": 10.0,
+   "avg": 9.0
   },
   {
    "tur": "SEBZE",
@@ -474,8 +474,8 @@
    "v": "Çilek",
    "u": "KG",
    "lo": 200.0,
-   "hi": 450.0,
-   "avg": 325.0
+   "hi": 400.0,
+   "avg": 300.0
   },
   {
    "tur": "MEYVE",
