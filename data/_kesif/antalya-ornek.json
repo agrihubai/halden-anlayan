@@ -1,8 +1,8 @@
 {
- "tarih": "2026-11-26",
+ "tarih": "2026-11-27",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/e14b11c3-d6d6-4e89-afe7-136e88e27102_26.11.2026.pdf",
-  "PdfDate": "26.11.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/01556675-efb2-4218-89e2-36663659906e_27.11.2026.pdf",
+  "PdfDate": "27.11.2026"
  },
  "satir": [
   {
@@ -10,8 +10,8 @@
    "v": "Biber(Dolma)",
    "u": "KG",
    "lo": 20.0,
-   "hi": 40.0,
-   "avg": 30.0
+   "hi": 45.0,
+   "avg": 32.5
   },
   {
    "tur": "SEBZE",
@@ -58,16 +58,16 @@
    "v": "Biber (Üçburun)",
    "u": "KG",
    "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "hi": 55.0,
+   "avg": 42.5
   },
   {
    "tur": "SEBZE",
    "v": "Brokoli",
    "u": "KG",
    "lo": 30.0,
-   "hi": 70.0,
-   "avg": 50.0
+   "hi": 65.0,
+   "avg": 47.5
   },
   {
    "tur": "SEBZE",
@@ -130,8 +130,8 @@
    "v": "Havuç (Beypazarı)",
    "u": "KG",
    "lo": 10.0,
-   "hi": 18.0,
-   "avg": 14.0
+   "hi": 15.0,
+   "avg": 12.5
   },
   {
    "tur": "SEBZE",
@@ -314,16 +314,16 @@
    "v": "Patlıcan",
    "u": "KG",
    "lo": 25.0,
-   "hi": 60.0,
-   "avg": 42.5
+   "hi": 65.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
    "v": "Patlıcan (Topak)",
    "u": "KG",
    "lo": 30.0,
-   "hi": 55.0,
-   "avg": 42.5
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
@@ -473,9 +473,9 @@
    "tur": "MEYVE",
    "v": "Çilek",
    "u": "KG",
-   "lo": 200.0,
-   "hi": 400.0,
-   "avg": 300.0
+   "lo": 150.0,
+   "hi": 350.0,
+   "avg": 250.0
   },
   {
    "tur": "MEYVE",
@@ -522,8 +522,8 @@
    "v": "Limon",
    "u": "KG",
    "lo": 5.0,
-   "hi": 25.0,
-   "avg": 15.0
+   "hi": 23.0,
+   "avg": 14.0
   },
   {
    "tur": "MEYVE",
@@ -554,8 +554,8 @@
    "v": "Portakal (Sıkmalık)",
    "u": "KG",
    "lo": 15.0,
-   "hi": 35.0,
-   "avg": 25.0
+   "hi": 25.0,
+   "avg": 20.0
   },
   {
    "tur": "MEYVE",
@@ -577,9 +577,9 @@
    "tur": "MEYVE",
    "v": "Portakal (Meyvelik)",
    "u": "KG",
-   "lo": 20.0,
-   "hi": 40.0,
-   "avg": 30.0
+   "lo": 15.0,
+   "hi": 35.0,
+   "avg": 25.0
   },
   {
    "tur": "İTHAL",
