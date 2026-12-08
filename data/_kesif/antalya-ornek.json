@@ -1,8 +1,8 @@
 {
- "tarih": "2026-11-27",
+ "tarih": "2026-11-28",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/01556675-efb2-4218-89e2-36663659906e_27.11.2026.pdf",
-  "PdfDate": "27.11.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/9743e89e-477c-4dfe-8a7f-e1e02238027a_28.11.2026.pdf",
+  "PdfDate": "28.11.2026"
  },
  "satir": [
   {
@@ -146,8 +146,8 @@
    "v": "Hıyar (Silorpaket)",
    "u": "KG",
    "lo": 45.0,
-   "hi": 75.0,
-   "avg": 60.0
+   "hi": 80.0,
+   "avg": 62.5
   },
   {
    "tur": "SEBZE",
@@ -170,8 +170,8 @@
    "v": "Kabak (Sakız)",
    "u": "KG",
    "lo": 30.0,
-   "hi": 65.0,
-   "avg": 47.5
+   "hi": 70.0,
+   "avg": 50.0
   },
   {
    "tur": "SEBZE",
@@ -314,8 +314,8 @@
    "v": "Patlıcan",
    "u": "KG",
    "lo": 25.0,
-   "hi": 65.0,
-   "avg": 45.0
+   "hi": 70.0,
+   "avg": 47.5
   },
   {
    "tur": "SEBZE",
@@ -490,8 +490,8 @@
    "v": "Amme(Trabzon Hurması)",
    "u": "KG",
    "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "hi": 70.0,
+   "avg": 50.0
   },
   {
    "tur": "MEYVE",
