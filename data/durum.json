@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-08T23:37+00:00",
+ "guncelleme": "2026-12-09T11:39+00:00",
  "kaynaklar": {
   "kur": {
    "durum": "tamam",
    "kayit": 5359,
-   "sure_sn": 10
+   "sure_sn": 2
   },
   "izmir": {
    "durum": "tamam",
-   "kayit": 28820,
-   "sure_sn": 13
+   "kayit": 28904,
+   "sure_sn": 22
   },
   "antalya": {
    "durum": "tamam",
-   "kayit": 11283,
-   "sure_sn": 44
+   "kayit": 11365,
+   "sure_sn": 47
   },
   "gazipasa": {
    "durum": "hata",
@@ -24,27 +24,27 @@
   "atb": {
    "durum": "hata",
    "mesaj": "HTTP Error 404: Not Found",
-   "sure_sn": 2
+   "sure_sn": 1
   },
   "junta": {
    "durum": "tamam",
    "kayit": 176305,
-   "sure_sn": 5
+   "sure_sn": 7
   },
   "mercamadrid": {
    "durum": "tamam",
    "kayit": 149006,
-   "sure_sn": 132
+   "sure_sn": 133
   },
   "hks": {
    "durum": "tamam",
-   "kayit": 1196008,
-   "sure_sn": 55
+   "kayit": 1196474,
+   "sure_sn": 85
   },
   "ispanya": {
    "durum": "tamam",
    "kayit": 61328,
-   "sure_sn": 147
+   "sure_sn": 295
   }
  }
 }
