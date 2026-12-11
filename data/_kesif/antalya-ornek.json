@@ -1,8 +1,8 @@
 {
- "tarih": "2026-11-30",
+ "tarih": "2026-12-01",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/91830ff8-642c-416d-bd52-4a23bb6d4b08_30.11.2026.pdf",
-  "PdfDate": "30.11.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/2b1e4043-5bba-4f42-8659-de2fe8bf5f56_01.12.2026.pdf",
+  "PdfDate": "01.12.2026"
  },
  "satir": [
   {
@@ -82,8 +82,8 @@
    "v": "Domates(Çeri)",
    "u": "KG",
    "lo": 60.0,
-   "hi": 110.0,
-   "avg": 85.0
+   "hi": 100.0,
+   "avg": 80.0
   },
   {
    "tur": "SEBZE",
@@ -473,9 +473,9 @@
    "tur": "MEYVE",
    "v": "Çilek",
    "u": "KG",
-   "lo": 150.0,
-   "hi": 350.0,
-   "avg": 250.0
+   "lo": 200.0,
+   "hi": 400.0,
+   "avg": 300.0
   },
   {
    "tur": "MEYVE",
@@ -492,22 +492,6 @@
    "lo": 30.0,
    "hi": 70.0,
    "avg": 50.0
-  },
-  {
-   "tur": "MEYVE",
-   "v": "Kavun",
-   "u": "KG",
-   "lo": 14.0,
-   "hi": 35.0,
-   "avg": 24.5
-  },
-  {
-   "tur": "MEYVE",
-   "v": "Erik(Anjelik)",
-   "u": "KG",
-   "lo": 35.0,
-   "hi": 50.0,
-   "avg": 42.5
   },
   {
    "tur": "MEYVE",

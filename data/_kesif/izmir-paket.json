@@ -2,7 +2,7 @@
  "help": "https://acikveri.bizizmir.com/api/3/action/help_show?name=package_show",
  "success": true,
  "result": {
-  "license_title": "İzmir Büyükşehir Belediyesi Açık Veri Lisansı",
+  "license_title": "Izmir Metropolitan Municipality Open Data License",
   "maintainer": "İzBB Sebze Halleri Şube Müdürlüğü",
   "relationships_as_object": [],
   "private": false,
@@ -10,7 +10,7 @@
   "num_tags": 2,
   "id": "39f883f1-5627-4ec0-b424-8f65baf01969",
   "metadata_created": "2020-09-01T09:29:52.786668",
-  "metadata_modified": "2026-12-10T07:54:13.687320",
+  "metadata_modified": "2026-12-10T23:03:10.610262",
   "author": "İzBB Sebze Halleri Şube Müdürlüğü",
   "author_email": "acikveri@bizizmir.com",
   "state": "active",
@@ -22,8 +22,8 @@
     "mimetype": null,
     "cache_url": null,
     "tracking_summary": {
-     "total": 702,
-     "recent": 8
+     "total": 703,
+     "recent": 6
     },
     "hash": "",
     "description": "Güncel sebze ve meyve hal fiyatları bilgisini içeren web sayfası.",
@@ -530,9 +530,9 @@
     "created": "2024-01-03T07:48:33.194665",
     "state": "active",
     "mimetype_inner": null,
-    "last_modified": "2026-12-09T22:15:09.079540",
+    "last_modified": "2026-12-10T22:15:08.357747",
     "position": 19,
-    "revision_id": "29ba081b-6b03-4793-ad76-f61f6d37b6ab",
+    "revision_id": "d39c0a95-54d6-4d60-abff-9ac08dd86853",
     "url_type": null,
     "id": "71ab2fea-f2f5-4401-85cf-dba09baf5135",
     "resource_type": null,
@@ -542,7 +542,6 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 52,
-     "recent": 4
+     "total": 56,
+     "recent": 8
     },
-   
