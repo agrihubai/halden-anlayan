@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-01",
+ "tarih": "2026-12-02",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/2b1e4043-5bba-4f42-8659-de2fe8bf5f56_01.12.2026.pdf",
-  "PdfDate": "01.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/988b1a07-0778-4d73-9934-e369dbaed337_02.12.2026.pdf",
+  "PdfDate": "02.12.2026"
  },
  "satir": [
   {
@@ -26,8 +26,8 @@
    "v": "Biber (Çarli)",
    "u": "KG",
    "lo": 15.0,
-   "hi": 30.0,
-   "avg": 22.5
+   "hi": 35.0,
+   "avg": 25.0
   },
   {
    "tur": "SEBZE",
@@ -81,9 +81,9 @@
    "tur": "SEBZE",
    "v": "Domates(Çeri)",
    "u": "KG",
-   "lo": 60.0,
-   "hi": 100.0,
-   "avg": 80.0
+   "lo": 50.0,
+   "hi": 150.0,
+   "avg": 100.0
   },
   {
    "tur": "SEBZE",
@@ -137,17 +137,17 @@
    "tur": "SEBZE",
    "v": "Hıyar",
    "u": "KG",
-   "lo": 40.0,
-   "hi": 80.0,
-   "avg": 60.0
+   "lo": 55.0,
+   "hi": 100.0,
+   "avg": 77.5
   },
   {
    "tur": "SEBZE",
    "v": "Hıyar (Silorpaket)",
    "u": "KG",
-   "lo": 45.0,
-   "hi": 80.0,
-   "avg": 62.5
+   "lo": 55.0,
+   "hi": 100.0,
+   "avg": 77.5
   },
   {
    "tur": "SEBZE",
@@ -169,9 +169,9 @@
    "tur": "SEBZE",
    "v": "Kabak (Sakız)",
    "u": "KG",
-   "lo": 30.0,
-   "hi": 70.0,
-   "avg": 50.0
+   "lo": 40.0,
+   "hi": 80.0,
+   "avg": 60.0
   },
   {
    "tur": "SEBZE",
@@ -242,16 +242,16 @@
    "v": "Marul (Aysberk)",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 55.0,
-   "avg": 42.5
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Düz)",
    "u": "ADET",
    "lo": 20.0,
-   "hi": 40.0,
-   "avg": 30.0
+   "hi": 45.0,
+   "avg": 32.5
   },
   {
    "tur": "SEBZE",
@@ -266,8 +266,8 @@
    "v": "Maydanoz",
    "u": "BAĞ",
    "lo": 6.0,
-   "hi": 12.0,
-   "avg": 9.0
+   "hi": 15.0,
+   "avg": 10.5
   },
   {
    "tur": "SEBZE",
@@ -314,16 +314,16 @@
    "v": "Patlıcan",
    "u": "KG",
    "lo": 40.0,
-   "hi": 80.0,
-   "avg": 60.0
+   "hi": 85.0,
+   "avg": 62.5
   },
   {
    "tur": "SEBZE",
    "v": "Patlıcan (Topak)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 80.0,
-   "avg": 60.0
+   "hi": 85.0,
+   "avg": 62.5
   },
   {
    "tur": "SEBZE",
@@ -377,9 +377,9 @@
    "tur": "SEBZE",
    "v": "Soğan (Yeşil)",
    "u": "KG",
-   "lo": 50.0,
-   "hi": 100.0,
-   "avg": 75.0
+   "lo": 40.0,
+   "hi": 80.0,
+   "avg": 60.0
   },
   {
    "tur": "SEBZE",
@@ -458,8 +458,8 @@
    "v": "Elma (Grannysmith)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 70.0,
-   "avg": 55.0
+   "hi": 65.0,
+   "avg": 52.5
   },
   {
    "tur": "MEYVE",
@@ -482,8 +482,8 @@
    "v": "Greyfurt",
    "u": "KG",
    "lo": 15.0,
-   "hi": 30.0,
-   "avg": 22.5
+   "hi": 25.0,
+   "avg": 20.0
   },
   {
    "tur": "MEYVE",
@@ -514,8 +514,8 @@
    "v": "Mandalina",
    "u": "KG",
    "lo": 18.0,
-   "hi": 40.0,
-   "avg": 29.0
+   "hi": 45.0,
+   "avg": 31.5
   },
   {
    "tur": "MEYVE",
