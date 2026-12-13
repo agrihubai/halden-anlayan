@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-02",
+ "tarih": "2026-12-03",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/988b1a07-0778-4d73-9934-e369dbaed337_02.12.2026.pdf",
-  "PdfDate": "02.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/09059ea7-5a55-46f5-a477-4ea3e5530ce8_03.12.2026.pdf",
+  "PdfDate": "03.12.2026"
  },
  "satir": [
   {
@@ -130,8 +130,8 @@
    "v": "Havuç (Beypazarı)",
    "u": "KG",
    "lo": 10.0,
-   "hi": 15.0,
-   "avg": 12.5
+   "hi": 22.0,
+   "avg": 16.0
   },
   {
    "tur": "SEBZE",
@@ -153,9 +153,9 @@
    "tur": "SEBZE",
    "v": "Ispanak",
    "u": "KG",
-   "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "lo": 25.0,
+   "hi": 50.0,
+   "avg": 37.5
   },
   {
    "tur": "SEBZE",
@@ -458,8 +458,8 @@
    "v": "Elma (Grannysmith)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 65.0,
-   "avg": 52.5
+   "hi": 60.0,
+   "avg": 50.0
   },
   {
    "tur": "MEYVE",
