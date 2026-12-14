@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-03",
+ "tarih": "2026-12-04",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/09059ea7-5a55-46f5-a477-4ea3e5530ce8_03.12.2026.pdf",
-  "PdfDate": "03.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/d521a342-ca65-4818-b378-805116159434_04.12.2026.pdf",
+  "PdfDate": "04.12.2026"
  },
  "satir": [
   {
@@ -65,9 +65,9 @@
    "tur": "SEBZE",
    "v": "Brokoli",
    "u": "KG",
-   "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "lo": 40.0,
+   "hi": 80.0,
+   "avg": 60.0
   },
   {
    "tur": "SEBZE",
@@ -129,25 +129,25 @@
    "tur": "SEBZE",
    "v": "Havuç (Beypazarı)",
    "u": "KG",
-   "lo": 10.0,
-   "hi": 22.0,
-   "avg": 16.0
+   "lo": 15.0,
+   "hi": 30.0,
+   "avg": 22.5
   },
   {
    "tur": "SEBZE",
    "v": "Hıyar",
    "u": "KG",
-   "lo": 55.0,
-   "hi": 100.0,
-   "avg": 77.5
+   "lo": 60.0,
+   "hi": 110.0,
+   "avg": 85.0
   },
   {
    "tur": "SEBZE",
    "v": "Hıyar (Silorpaket)",
    "u": "KG",
-   "lo": 55.0,
-   "hi": 100.0,
-   "avg": 77.5
+   "lo": 60.0,
+   "hi": 110.0,
+   "avg": 85.0
   },
   {
    "tur": "SEBZE",
@@ -186,8 +186,8 @@
    "v": "Karnabahar",
    "u": "KG",
    "lo": 20.0,
-   "hi": 50.0,
-   "avg": 35.0
+   "hi": 60.0,
+   "avg": 40.0
   },
   {
    "tur": "SEBZE",
@@ -337,9 +337,9 @@
    "tur": "SEBZE",
    "v": "Pırasa",
    "u": "KG",
-   "lo": 20.0,
-   "hi": 40.0,
-   "avg": 30.0
+   "lo": 25.0,
+   "hi": 50.0,
+   "avg": 37.5
   },
   {
    "tur": "SEBZE",
@@ -378,8 +378,8 @@
    "v": "Soğan (Yeşil)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 80.0,
-   "avg": 60.0
+   "hi": 110.0,
+   "avg": 75.0
   },
   {
    "tur": "SEBZE",
@@ -506,8 +506,8 @@
    "v": "Limon",
    "u": "KG",
    "lo": 5.0,
-   "hi": 25.0,
-   "avg": 15.0
+   "hi": 20.0,
+   "avg": 12.5
   },
   {
    "tur": "MEYVE",
