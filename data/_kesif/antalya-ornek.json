@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-04",
+ "tarih": "2026-12-05",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/d521a342-ca65-4818-b378-805116159434_04.12.2026.pdf",
-  "PdfDate": "04.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/93bf0181-f593-48e6-84b1-fc877630bb5f_05.12.2026.pdf",
+  "PdfDate": "05.12.2026"
  },
  "satir": [
   {
@@ -188,14 +188,6 @@
    "lo": 20.0,
    "hi": 60.0,
    "avg": 40.0
-  },
-  {
-   "tur": "SEBZE",
-   "v": "Kereviz",
-   "u": "KG",
-   "lo": 25.0,
-   "hi": 40.0,
-   "avg": 32.5
   },
   {
    "tur": "SEBZE",
@@ -572,14 +564,6 @@
    "lo": 250.0,
    "hi": 600.0,
    "avg": 425.0
-  },
-  {
-   "tur": "İTHAL",
-   "v": "Ahududu",
-   "u": "KG",
-   "lo": 1200.0,
-   "hi": 2180.0,
-   "avg": 1690.0
   },
   {
    "tur": "İTHAL",
