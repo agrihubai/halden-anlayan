@@ -1,17 +1,17 @@
 {
- "tarih": "2026-12-05",
+ "tarih": "2026-12-07",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/93bf0181-f593-48e6-84b1-fc877630bb5f_05.12.2026.pdf",
-  "PdfDate": "05.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/37484540-1c95-4770-bd23-feaa751f08e8_07.12.2026.pdf",
+  "PdfDate": "07.12.2026"
  },
  "satir": [
   {
    "tur": "SEBZE",
    "v": "Biber(Dolma)",
    "u": "KG",
-   "lo": 20.0,
-   "hi": 40.0,
-   "avg": 30.0
+   "lo": 25.0,
+   "hi": 50.0,
+   "avg": 37.5
   },
   {
    "tur": "SEBZE",
@@ -25,9 +25,9 @@
    "tur": "SEBZE",
    "v": "Biber (Çarli)",
    "u": "KG",
-   "lo": 15.0,
-   "hi": 35.0,
-   "avg": 25.0
+   "lo": 25.0,
+   "hi": 40.0,
+   "avg": 32.5
   },
   {
    "tur": "SEBZE",
@@ -42,24 +42,24 @@
    "v": "Biber (Şili)",
    "u": "KG",
    "lo": 80.0,
-   "hi": 110.0,
-   "avg": 95.0
+   "hi": 120.0,
+   "avg": 100.0
   },
   {
    "tur": "SEBZE",
    "v": "Biber (Sivri)",
    "u": "KG",
    "lo": 25.0,
-   "hi": 50.0,
-   "avg": 37.5
+   "hi": 60.0,
+   "avg": 42.5
   },
   {
    "tur": "SEBZE",
    "v": "Biber (Üçburun)",
    "u": "KG",
-   "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "lo": 40.0,
+   "hi": 70.0,
+   "avg": 55.0
   },
   {
    "tur": "SEBZE",
@@ -90,16 +90,16 @@
    "v": "Domates",
    "u": "KG",
    "lo": 25.0,
-   "hi": 50.0,
-   "avg": 37.5
+   "hi": 60.0,
+   "avg": 42.5
   },
   {
    "tur": "SEBZE",
    "v": "Domates (Pembe)",
    "u": "KG",
    "lo": 45.0,
-   "hi": 75.0,
-   "avg": 60.0
+   "hi": 80.0,
+   "avg": 62.5
   },
   {
    "tur": "SEBZE",
@@ -121,33 +121,33 @@
    "tur": "SEBZE",
    "v": "Fesleğen",
    "u": "KG",
-   "lo": 8.0,
-   "hi": 15.0,
-   "avg": 11.5
+   "lo": 10.0,
+   "hi": 20.0,
+   "avg": 15.0
   },
   {
    "tur": "SEBZE",
    "v": "Havuç (Beypazarı)",
    "u": "KG",
-   "lo": 15.0,
-   "hi": 30.0,
-   "avg": 22.5
+   "lo": 19.0,
+   "hi": 35.0,
+   "avg": 27.0
   },
   {
    "tur": "SEBZE",
    "v": "Hıyar",
    "u": "KG",
    "lo": 60.0,
-   "hi": 110.0,
-   "avg": 85.0
+   "hi": 120.0,
+   "avg": 90.0
   },
   {
    "tur": "SEBZE",
    "v": "Hıyar (Silorpaket)",
    "u": "KG",
-   "lo": 60.0,
-   "hi": 110.0,
-   "avg": 85.0
+   "lo": 80.0,
+   "hi": 140.0,
+   "avg": 110.0
   },
   {
    "tur": "SEBZE",
@@ -188,6 +188,14 @@
    "lo": 20.0,
    "hi": 60.0,
    "avg": 40.0
+  },
+  {
+   "tur": "SEBZE",
+   "v": "Kereviz",
+   "u": "KG",
+   "lo": 25.0,
+   "hi": 40.0,
+   "avg": 32.5
   },
   {
    "tur": "SEBZE",
@@ -234,24 +242,24 @@
    "v": "Marul (Aysberk)",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "hi": 67.0,
+   "avg": 48.5
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Düz)",
    "u": "ADET",
    "lo": 20.0,
-   "hi": 45.0,
-   "avg": 32.5
+   "hi": 50.0,
+   "avg": 35.0
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Kıvırcık)",
    "u": "ADET",
    "lo": 20.0,
-   "hi": 45.0,
-   "avg": 32.5
+   "hi": 50.0,
+   "avg": 35.0
   },
   {
    "tur": "SEBZE",
@@ -282,40 +290,40 @@
    "v": "Patates (Baby)",
    "u": "KG",
    "lo": 25.0,
-   "hi": 50.0,
-   "avg": 37.5
+   "hi": 45.0,
+   "avg": 35.0
   },
   {
    "tur": "SEBZE",
    "v": "Patates",
    "u": "KG",
-   "lo": 15.0,
-   "hi": 32.0,
-   "avg": 23.5
+   "lo": 18.0,
+   "hi": 35.0,
+   "avg": 26.5
   },
   {
    "tur": "SEBZE",
    "v": "Patates (Kumpir)",
    "u": "KG",
    "lo": 25.0,
-   "hi": 50.0,
-   "avg": 37.5
+   "hi": 40.0,
+   "avg": 32.5
   },
   {
    "tur": "SEBZE",
    "v": "Patlıcan",
    "u": "KG",
    "lo": 40.0,
-   "hi": 85.0,
-   "avg": 62.5
+   "hi": 80.0,
+   "avg": 60.0
   },
   {
    "tur": "SEBZE",
    "v": "Patlıcan (Topak)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 85.0,
-   "avg": 62.5
+   "hi": 80.0,
+   "avg": 60.0
   },
   {
    "tur": "SEBZE",
@@ -337,33 +345,33 @@
    "tur": "SEBZE",
    "v": "Roka",
    "u": "BAĞ",
-   "lo": 8.0,
-   "hi": 15.0,
-   "avg": 11.5
+   "lo": 10.0,
+   "hi": 20.0,
+   "avg": 15.0
   },
   {
    "tur": "SEBZE",
    "v": "Sarımsak (Yerli)",
    "u": "KG",
    "lo": 70.0,
-   "hi": 130.0,
-   "avg": 100.0
+   "hi": 150.0,
+   "avg": 110.0
   },
   {
    "tur": "SEBZE",
    "v": "Semizotu",
    "u": "BAĞ",
    "lo": 8.0,
-   "hi": 15.0,
-   "avg": 11.5
+   "hi": 18.0,
+   "avg": 13.0
   },
   {
    "tur": "SEBZE",
    "v": "Soğan (Arpacık)",
    "u": "KG",
    "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "hi": 70.0,
+   "avg": 50.0
   },
   {
    "tur": "SEBZE",
@@ -377,9 +385,9 @@
    "tur": "SEBZE",
    "v": "Soğan (Kuru)",
    "u": "KG",
-   "lo": 15.0,
-   "hi": 32.0,
-   "avg": 23.5
+   "lo": 18.0,
+   "hi": 35.0,
+   "avg": 26.5
   },
   {
    "tur": "SEBZE",
@@ -393,33 +401,33 @@
    "tur": "SEBZE",
    "v": "Tere",
    "u": "BAĞ",
-   "lo": 7.0,
-   "hi": 15.0,
-   "avg": 11.0
+   "lo": 10.0,
+   "hi": 20.0,
+   "avg": 15.0
   },
   {
    "tur": "SEBZE",
    "v": "Tere (Su)",
    "u": "BAĞ",
-   "lo": 7.0,
-   "hi": 15.0,
-   "avg": 11.0
+   "lo": 10.0,
+   "hi": 20.0,
+   "avg": 15.0
   },
   {
    "tur": "SEBZE",
    "v": "Turp (Fındık)",
    "u": "KG",
    "lo": 10.0,
-   "hi": 15.0,
-   "avg": 12.5
+   "hi": 20.0,
+   "avg": 15.0
   },
   {
    "tur": "SEBZE",
    "v": "Turp (Kırmızı)",
    "u": "KG",
    "lo": 15.0,
-   "hi": 25.0,
-   "avg": 20.0
+   "hi": 35.0,
+   "avg": 25.0
   },
   {
    "tur": "MEYVE",
@@ -466,8 +474,8 @@
    "v": "Çilek",
    "u": "KG",
    "lo": 200.0,
-   "hi": 400.0,
-   "avg": 300.0
+   "hi": 370.0,
+   "avg": 285.0
   },
   {
    "tur": "MEYVE",
@@ -522,8 +530,8 @@
    "v": "Muz (Yerli)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 73.0,
-   "avg": 56.5
+   "hi": 70.0,
+   "avg": 55.0
   },
   {
    "tur": "MEYVE",
@@ -561,9 +569,17 @@
    "tur": "İTHAL",
    "v": "Altınçilek (Gooseberry)",
    "u": "KG",
-   "lo": 250.0,
-   "hi": 600.0,
-   "avg": 425.0
+   "lo": 350.0,
+   "hi": 750.0,
+   "avg": 550.0
+  },
+  {
+   "tur": "İTHAL",
+   "v": "Ahududu",
+   "u": "KG",
+   "lo": 1200.0,
+   "hi": 2100.0,
+   "avg": 1650.0
   },
   {
    "tur": "İTHAL",
@@ -578,24 +594,24 @@
    "v": "Ananas",
    "u": "ADET",
    "lo": 60.0,
-   "hi": 120.0,
-   "avg": 90.0
+   "hi": 130.0,
+   "avg": 95.0
   },
   {
    "tur": "İTHAL",
    "v": "Avakado",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "hi": 65.0,
+   "avg": 47.5
   },
   {
    "tur": "İTHAL",
    "v": "BlueBerry",
    "u": "KG",
    "lo": 500.0,
-   "hi": 960.0,
-   "avg": 730.0
+   "hi": 1100.0,
+   "avg": 800.0
   },
   {
    "tur": "İTHAL",
@@ -610,8 +626,8 @@
    "v": "Lime Limon",
    "u": "KG",
    "lo": 220.0,
-   "hi": 420.0,
-   "avg": 320.0
+   "hi": 435.0,
+   "avg": 327.5
   },
   {
    "tur": "İTHAL",
