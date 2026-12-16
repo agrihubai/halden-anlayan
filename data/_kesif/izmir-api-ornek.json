@@ -1,5 +1,5 @@
 {
- "BultenTarihi": "2026-12-12T00:00:00",
+ "BultenTarihi": "2026-12-14T00:00:00",
  "HalFiyatListesi": [
   {
    "OrtalamaUcret": 125,
@@ -119,11 +119,11 @@
    "Gorsel": "caaa92a9-b043-4558-b273-ede182151744.jpg"
   },
   {
-   "OrtalamaUcret": 57.5,
+   "OrtalamaUcret": 60,
    "MalAdi": "BİBER  SİVRİ",
    "Birim": "KG",
    "AsgariUcret": 35,
-   "AzamiUcret": 80,
+   "AzamiUcret": 85,
    "MalId": 106,
    "tarih": null,
    "HalTuru": 1,
@@ -145,11 +145,11 @@
    "Gorsel": "7f5bb06d-aaba-4e9f-8ed5-ae38b5c12dd7.jpg"
   },
   {
-   "OrtalamaUcret": 52.5,
+   "OrtalamaUcret": 55,
    "MalAdi": "BİBER ÇARLİSTON",
    "Birim": "KG",
    "AsgariUcret": 35,
-   "AzamiUcret": 70,
+   "AzamiUcret": 75,
    "MalId": 138,
    "tarih": null,
    "HalTuru": 1,
@@ -275,11 +275,11 @@
    "Gorsel": "74b6acf4-7c59-4076-9c26-0b80ccbf7ddc.jpg"
   },
   {
-   "OrtalamaUcret": 97.5,
+   "OrtalamaUcret": 107.5,
    "MalAdi": "DOMATES CHERRY",
    "Birim": "KG",
    "AsgariUcret": 75,
-   "AzamiUcret": 120,
+   "AzamiUcret": 140,
    "MalId": 222,
    "tarih": null,
-   "Hal
+   "HalTur
