@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-07",
+ "tarih": "2026-12-08",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/37484540-1c95-4770-bd23-feaa751f08e8_07.12.2026.pdf",
-  "PdfDate": "07.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/543bce8f-0bba-4ea0-aaf0-bd0dd362c263_08.12.2026.pdf",
+  "PdfDate": "08.12.2026"
  },
  "satir": [
   {
@@ -137,9 +137,9 @@
    "tur": "SEBZE",
    "v": "Hıyar",
    "u": "KG",
-   "lo": 60.0,
-   "hi": 120.0,
-   "avg": 90.0
+   "lo": 80.0,
+   "hi": 140.0,
+   "avg": 110.0
   },
   {
    "tur": "SEBZE",
@@ -474,8 +474,8 @@
    "v": "Çilek",
    "u": "KG",
    "lo": 200.0,
-   "hi": 370.0,
-   "avg": 285.0
+   "hi": 350.0,
+   "avg": 275.0
   },
   {
    "tur": "MEYVE",
@@ -514,8 +514,8 @@
    "v": "Mandalina",
    "u": "KG",
    "lo": 18.0,
-   "hi": 45.0,
-   "avg": 31.5
+   "hi": 40.0,
+   "avg": 29.0
   },
   {
    "tur": "MEYVE",
@@ -530,8 +530,8 @@
    "v": "Muz (Yerli)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 70.0,
-   "avg": 55.0
+   "hi": 73.0,
+   "avg": 56.5
   },
   {
    "tur": "MEYVE",

@@ -10,7 +10,7 @@
   "num_tags": 2,
   "id": "39f883f1-5627-4ec0-b424-8f65baf01969",
   "metadata_created": "2020-09-01T09:29:52.786668",
-  "metadata_modified": "2026-12-16T23:01:48.575029",
+  "metadata_modified": "2026-12-17T23:01:26.849101",
   "author": "İzBB Sebze Halleri Şube Müdürlüğü",
   "author_email": "acikveri@bizizmir.com",
   "state": "active",
@@ -516,8 +516,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 162,
-     "recent": 2
+     "total": 163,
+     "recent": 3
     },
     "hash": "",
     "description": "2024 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -530,9 +530,9 @@
     "created": "2024-01-03T07:48:33.194665",
     "state": "active",
     "mimetype_inner": null,
-    "last_modified": "2026-12-16T22:15:09.256431",
+    "last_modified": "2026-12-17T22:15:08.728876",
     "position": 19,
-    "revision_id": "488e2ca5-77fd-4a81-9aea-7139d9275142",
+    "revision_id": "87d4eac5-3910-4c0f-9598-0c342443e9ac",
     "url_type": null,
     "id": "71ab2fea-f2f5-4401-85cf-dba09baf5135",
     "resource_type": null,
@@ -542,6 +542,6 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 56,
-     "recent": 8
+     "total": 57,
+     "recent": 7
     },
