@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T09:24+00:00",
+ "guncelleme": "2026-12-19T21:27+00:00",
  "kaynaklar": {
   "kur": {
    "durum": "tamam",
@@ -13,8 +13,8 @@
   },
   "antalya": {
    "durum": "tamam",
-   "kayit": 12021,
-   "sure_sn": 36
+   "kayit": 12101,
+   "sure_sn": 50
   },
   "gazipasa": {
    "durum": "hata",
@@ -29,22 +29,22 @@
   "junta": {
    "durum": "tamam",
    "kayit": 176494,
-   "sure_sn": 3
+   "sure_sn": 5
   },
   "mercamadrid": {
    "durum": "tamam",
    "kayit": 149006,
-   "sure_sn": 129
+   "sure_sn": 140
   },
   "hks": {
    "durum": "tamam",
    "kayit": 1201062,
-   "sure_sn": 77
+   "sure_sn": 93
   },
   "ispanya": {
    "durum": "tamam",
    "kayit": 61488,
-   "sure_sn": 223
+   "sure_sn": 143
   }
  }
 }
