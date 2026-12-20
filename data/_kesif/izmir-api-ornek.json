@@ -1,5 +1,5 @@
 {
- "BultenTarihi": "2026-12-15T00:00:00",
+ "BultenTarihi": "2026-12-16T00:00:00",
  "HalFiyatListesi": [
   {
    "OrtalamaUcret": 125,
@@ -93,11 +93,11 @@
    "Gorsel": "1d2b43f4-bdf5-416f-9828-c5ec625d480c.jpg"
   },
   {
-   "OrtalamaUcret": 65,
+   "OrtalamaUcret": 85,
    "MalAdi": "BİBER  DOLMA",
    "Birim": "KG",
    "AsgariUcret": 40,
-   "AzamiUcret": 90,
+   "AzamiUcret": 130,
    "MalId": 107,
    "tarih": null,
    "HalTuru": 1,
@@ -119,11 +119,11 @@
    "Gorsel": "caaa92a9-b043-4558-b273-ede182151744.jpg"
   },
   {
-   "OrtalamaUcret": 60,
+   "OrtalamaUcret": 62.5,
    "MalAdi": "BİBER  SİVRİ",
    "Birim": "KG",
    "AsgariUcret": 35,
-   "AzamiUcret": 85,
+   "AzamiUcret": 90,
    "MalId": 106,
    "tarih": null,
    "HalTuru": 1,
@@ -145,11 +145,11 @@
    "Gorsel": "7f5bb06d-aaba-4e9f-8ed5-ae38b5c12dd7.jpg"
   },
   {
-   "OrtalamaUcret": 55,
+   "OrtalamaUcret": 57.5,
    "MalAdi": "BİBER ÇARLİSTON",
    "Birim": "KG",
    "AsgariUcret": 35,
-   "AzamiUcret": 75,
+   "AzamiUcret": 80,
    "MalId": 138,
    "tarih": null,
    "HalTuru": 1,
@@ -158,11 +158,11 @@
    "Gorsel": "4847eb03-18ef-4d61-8de9-bf004fe54dac.jpg"
   },
   {
-   "OrtalamaUcret": 90,
+   "OrtalamaUcret": 100,
    "MalAdi": "BİBER KIRMIZI",
    "Birim": "KG",
    "AsgariUcret": 60,
-   "AzamiUcret": 120,
+   "AzamiUcret": 140,
    "MalId": 142,
    "tarih": null,
    "HalTuru": 1,
@@ -171,11 +171,11 @@
    "Gorsel": "e57aa2f6-5f58-4e78-bf4c-46797317e932.jpg"
   },
   {
-   "OrtalamaUcret": 62.5,
+   "OrtalamaUcret": 67.5,
    "MalAdi": "BİBER KÖY(MAZO)",
    "Birim": "KG",
    "AsgariUcret": 35,
-   "AzamiUcret": 90,
+   "AzamiUcret": 100,
    "MalId": 1554,
    "tarih": null,
    "HalTuru": 1,
@@ -282,4 +282,4 @@
    "AzamiUcret": 140,
    "MalId": 222,
    "tarih": null,
-   "HalTur
+   

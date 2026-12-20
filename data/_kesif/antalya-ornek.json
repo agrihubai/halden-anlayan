@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-09",
+ "tarih": "2026-12-10",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/0f1574e4-d80b-4e1c-986f-5751af1bfa8b_09.12.2026.pdf",
-  "PdfDate": "09.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/7e94af86-bec9-4fc9-bebb-fccb6155c3e2_10.12.2026.pdf",
+  "PdfDate": "10.12.2026"
  },
  "satir": [
   {
@@ -473,9 +473,9 @@
    "tur": "MEYVE",
    "v": "Çilek",
    "u": "KG",
-   "lo": 200.0,
-   "hi": 350.0,
-   "avg": 275.0
+   "lo": 150.0,
+   "hi": 330.0,
+   "avg": 240.0
   },
   {
    "tur": "MEYVE",
@@ -506,8 +506,8 @@
    "v": "Limon",
    "u": "KG",
    "lo": 5.0,
-   "hi": 20.0,
-   "avg": 12.5
+   "hi": 15.0,
+   "avg": 10.0
   },
   {
    "tur": "MEYVE",
@@ -537,9 +537,9 @@
    "tur": "MEYVE",
    "v": "Portakal (Sıkmalık)",
    "u": "KG",
-   "lo": 15.0,
-   "hi": 20.0,
-   "avg": 17.5
+   "lo": 8.0,
+   "hi": 15.0,
+   "avg": 11.5
   },
   {
    "tur": "MEYVE",
@@ -561,9 +561,9 @@
    "tur": "MEYVE",
    "v": "Portakal (Meyvelik)",
    "u": "KG",
-   "lo": 15.0,
-   "hi": 30.0,
-   "avg": 22.5
+   "lo": 10.0,
+   "hi": 25.0,
+   "avg": 17.5
   },
   {
    "tur": "İTHAL",
