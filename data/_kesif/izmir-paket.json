@@ -2,7 +2,7 @@
  "help": "https://acikveri.bizizmir.com/api/3/action/help_show?name=package_show",
  "success": true,
  "result": {
-  "license_title": "İzmir Büyükşehir Belediyesi Açık Veri Lisansı",
+  "license_title": "Izmir Metropolitan Municipality Open Data License",
   "maintainer": "İzBB Sebze Halleri Şube Müdürlüğü",
   "relationships_as_object": [],
   "private": false,
@@ -22,7 +22,7 @@
     "mimetype": null,
     "cache_url": null,
     "tracking_summary": {
-     "total": 707,
+     "total": 708,
      "recent": 6
     },
     "hash": "",
@@ -48,7 +48,7 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 83,
+     "total": 84,
      "recent": 1
     },
     "hash": "",
@@ -545,4 +545,3 @@
      "total": 58,
      "recent": 6
     },
-   
