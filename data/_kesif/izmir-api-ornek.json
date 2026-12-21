@@ -1,5 +1,5 @@
 {
- "BultenTarihi": "2026-12-16T00:00:00",
+ "BultenTarihi": "2026-12-17T00:00:00",
  "HalFiyatListesi": [
   {
    "OrtalamaUcret": 125,
@@ -93,11 +93,11 @@
    "Gorsel": "1d2b43f4-bdf5-416f-9828-c5ec625d480c.jpg"
   },
   {
-   "OrtalamaUcret": 85,
+   "OrtalamaUcret": 80,
    "MalAdi": "BİBER  DOLMA",
    "Birim": "KG",
    "AsgariUcret": 40,
-   "AzamiUcret": 130,
+   "AzamiUcret": 120,
    "MalId": 107,
    "tarih": null,
    "HalTuru": 1,
@@ -275,11 +275,11 @@
    "Gorsel": "74b6acf4-7c59-4076-9c26-0b80ccbf7ddc.jpg"
   },
   {
-   "OrtalamaUcret": 107.5,
+   "OrtalamaUcret": 112.5,
    "MalAdi": "DOMATES CHERRY",
    "Birim": "KG",
    "AsgariUcret": 75,
-   "AzamiUcret": 140,
+   "AzamiUcret": 150,
    "MalId": 222,
    "tarih": null,
    
