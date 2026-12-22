@@ -31,22 +31,22 @@ Apples,Farmgate price,Apples - Red delicious and other red varieties,€/100Kg,M
 Apples,Farmgate price,Apples - Red delicious and other red varieties,€/100Kg,Week,295
 Apples,Retail buying price,Apples - All types and varieties,€/100Kg,Month,12
 Apples,Retail buying price,Apples - All types and varieties,€/100Kg,Week,52
-Apples,Retail buying price,Apples - Fuji,€/100Kg,Month,34
+Apples,Retail buying price,Apples - Fuji,€/100Kg,Month,35
 Apples,Retail buying price,Apples - Fuji,€/100Kg,Week,52
-Apples,Retail buying price,Apples - Gala,€/100Kg,Month,34
+Apples,Retail buying price,Apples - Gala,€/100Kg,Month,35
 Apples,Retail buying price,Apples - Gala,€/100Kg,Week,52
-Apples,Retail buying price,Apples - Golden delicious,€/100Kg,Month,34
+Apples,Retail buying price,Apples - Golden delicious,€/100Kg,Month,35
 Apples,Retail buying price,Apples - Golden delicious,€/100Kg,Week,52
-Apples,Retail buying price,Apples - Granny smith,€/100Kg,Month,34
+Apples,Retail buying price,Apples - Granny smith,€/100Kg,Month,35
 Apples,Retail buying price,Apples - Granny smith,€/100Kg,Week,52
-Apples,Retail buying price,Apples - National weighted average of all types and varieties,€/100Kg,Month,22
-Apples,Retail buying price,Apples - Red delicious and other red varieties,€/100Kg,Month,22
-Apples,Retail selling price,Apples - Fuji,€/100Kg,Month,13
-Apples,Retail selling price,Apples - Gala,€/100Kg,Month,19
-Apples,Retail selling price,Apples - Golden delicious,€/100Kg,Month,19
-Apples,Retail selling price,Apples - Granny smith,€/100Kg,Month,19
-Apples,Retail selling price,Apples - National weighted average of all types and varieties,€/100Kg,Month,19
-Apples,Retail selling price,Apples - Red delicious and other red varieties,€/100Kg,Month,19
+Apples,Retail buying price,Apples - National weighted average of all types and varieties,€/100Kg,Month,23
+Apples,Retail buying price,Apples - Red delicious and other red varieties,€/100Kg,Month,23
+Apples,Retail selling price,Apples - Fuji,€/100Kg,Month,14
+Apples,Retail selling price,Apples - Gala,€/100Kg,Month,20
+Apples,Retail selling price,Apples - Golden delicious,€/100Kg,Month,20
+Apples,Retail selling price,Apples - Granny smith,€/100Kg,Month,20
+Apples,Retail selling price,Apples - National weighted average of all types and varieties,€/100Kg,Month,20
+Apples,Retail selling price,Apples - Red delicious and other red varieties,€/100Kg,Month,20
 Apples for processing,Farmgate price,Apples for processing - All types and varieties,€/100Kg,Month,70
 Apricots,Ex-packaging station price,Apricots - All types and varieties - large packaging,€/100Kg,Month,77
 Apricots,Ex-packaging station price,Apricots - All types and varieties - large packaging,€/100Kg,Week,255
@@ -67,8 +67,8 @@ Bananas,Farmgate price,Bananas – EU – All types and varieties,€/100Kg,Mont
 Bananas,Farmgate price,Bananas – EU – All types and varieties,€/100Kg,Week,309
 Bananas,Retail buying price,Bananas – EU – All types and varieties,€/100Kg,Month,194
 Bananas,Retail buying price,Bananas – EU – All types and varieties,€/100Kg,Week,778
-Bananas,Retail selling price,Bananas - EU Origins,€/100Kg,Month,13
-Bananas,Retail selling price,Bananas – EU – All types and varieties,€/100Kg,Month,13
+Bananas,Retail selling price,Bananas - EU Origins,€/100Kg,Month,14
+Bananas,Retail selling price,Bananas – EU – All types and varieties,€/100Kg,Month,14
 Beans,Ex-packaging station price,Beans - All types and varieties,€/100Kg,Month,238
 Beans,Ex-packaging station price,Beans - All types and varieties,€/100Kg,Week,963
 Beans,Ex-packaging station price,Beans - Filet,€/100Kg,Month,10
@@ -143,15 +143,15 @@ Nectarines,Farmgate price,Nectarines - Yellow flesh,€/100Kg,Month,44
 Nectarines,Farmgate price,Nectarines - Yellow flesh,€/100Kg,Week,168
 Nectarines,Retail buying price,Nectarines - All types and varieties,€/100Kg,Month,12
 Nectarines,Retail buying price,Nectarines - All types and varieties,€/100Kg,Week,49
-Nectarines,Retail buying price,Nectarines - National weighted average of all types and varieties,€/100Kg,Month,21
-Nectarines,Retail buying price,Nectarines - White flesh,€/100Kg,Month,32
+Nectarines,Retail buying price,Nectarines - National weighted average of all types and varieties,€/100Kg,Month,22
+Nectarines,Retail buying price,Nectarines - White flesh,€/100Kg,Month,33
 Nectarines,Retail buying price,Nectarines - White flesh,€/100Kg,Week,32
-Nectarines,Retail buying price,Nectarines - Yellow flesh,€/100Kg,Month,33
+Nectarines,Retail buying price,Nectarines - Yellow flesh,€/100Kg,Month,34
 Nectarines,Retail buying price,Nectarines - Yellow flesh,€/100Kg,Week,49
 Nectarines,Retail selling price,"Nectarines - Flat nectarine, size A/B, trays or packages of around 5 kg",€/100Kg,Month,1
-Nectarines,Retail selling price,Nectarines - National weighted average of all types and varieties,€/100Kg,Month,18
+Nectarines,Retail selling price,Nectarines - National weighted average of all types and varieties,€/100Kg,Month,19
 Nectarines,Retail selling price,Nectarines - White flesh,€/100Kg,Month,4
-Nectarines,Retail selling price,Nectarines - Yellow flesh,€/100Kg,Month,17
+Nectarines,Retail selling price,Nectarines - Yellow flesh,€/100Kg,Month,18
 Nectarines for processing,Farmgate price,Nectarines for processing - All types and varieties,€/100Kg,Month,6
 Onions,Ex-packaging station price,Onions - All types and varieties,€/100Kg,Month,186
 Onions,Ex-packaging station price,Onions - All types and varieties,€/100Kg,Week,737
@@ -191,7 +191,7 @@ Oranges,Farmgate price,Oranges - Valencia late,€/100Kg,Month,21
 Oranges,Farmgate price,Oranges - Valencia late,€/100Kg,Week,76
 Oranges,Retail buying price,Oranges - Lanelate,€/100Kg,Month,9
 Oranges,Retail buying price,Oranges - Lanelate,€/100Kg,Week,34
-Oranges,Retail buying price,Oranges - National weighted average of main varieties covering at least 70 % of the representative market in the reference period of the notification,€/100Kg,Month,34
+Oranges,Retail buying price,Oranges - National weighted average of main varieties covering at least 70 % of the representative market in the reference period of the notification,€/100Kg,Month,35
 Oranges,Retail buying price,Oranges - National weighted average of main varieties covering at least 70 % of the representative market in the reference period of the notification,€/100Kg,Week,49
 Oranges,Retail buying price,Oranges - Navel,€/100Kg,Month,12
 Oranges,Retail buying price,Oranges - Navel,€/100Kg,Week,44
@@ -203,7 +203,7 @@ Oranges,Retail buying price,Oranges - Salustiana,€/100Kg,Month,3
 Oranges,Retail buying price,Oranges - Salustiana,€/100Kg,Week,8
 Oranges,Retail buying price,Oranges - Valencia late,€/100Kg,Month,7
 Oranges,Retail buying price,Oranges - Valencia late,€/100Kg,Week,24
-Oranges,Retail selling price,Oranges - National weighted average of main varieties covering at least 70 % of the representative market in the reference period of the notification,€/100Kg,Month,19
+Oranges,Retail selling price,Oranges - National weighted average of main varieties covering at least 70 % of the representative market in the reference period of the notification,€/100Kg,Month,20
 Oranges for processing,Farmgate price,Oranges for processing - All types and varieties,€/100Kg,Month,44
 Organic-Oranges,Ex-packaging station price,Organic-Oranges - Navel,€/100Kg,Month,7
 Organic-Oranges,Ex-packaging station price,Organic-Oranges - Navel,€/100Kg,Week,19
@@ -312,15 +312,15 @@ Tomatoes,Farmgate price,Tomatoes - Round,€/100Kg,Month,71
 Tomatoes,Farmgate price,Tomatoes - Round,€/100Kg,Week,314
 Tomatoes,Farmgate price,"Tomatoes - Trusses=Vine/""Grappes""",€/100Kg,Month,69
 Tomatoes,Farmgate price,"Tomatoes - Trusses=Vine/""Grappes""",€/100Kg,Week,297
-Tomatoes,Retail buying price,Tomatoes - Cherry/Special,€/100Kg,Month,34
+Tomatoes,Retail buying price,Tomatoes - Cherry/Special,€/100Kg,Month,35
 Tomatoes,Retail buying price,Tomatoes - Cherry/Special,€/100Kg,Week,52
-Tomatoes,Retail buying price,Tomatoes - Round,€/100Kg,Month,34
+Tomatoes,Retail buying price,Tomatoes - Round,€/100Kg,Month,35
 Tomatoes,Retail buying price,Tomatoes - Round,€/100Kg,Week,50
-Tomatoes,Retail buying price,"Tomatoes - Trusses=Vine/""Grappes""",€/100Kg,Month,34
+Tomatoes,Retail buying price,"Tomatoes - Trusses=Vine/""Grappes""",€/100Kg,Month,35
 Tomatoes,Retail buying price,"Tomatoes - Trusses=Vine/""Grappes""",€/100Kg,Week,45
-Tomatoes,Retail selling price,Tomatoes - Cherry/Special,€/100Kg,Month,19
-Tomatoes,Retail selling price,Tomatoes - Round,€/100Kg,Month,19
-Tomatoes,Retail selling price,"Tomatoes - Trusses=Vine/""Grappes""",€/100Kg,Month,19
+Tomatoes,Retail selling price,Tomatoes - Cherry/Special,€/100Kg,Month,20
+Tomatoes,Retail selling price,Tomatoes - Round,€/100Kg,Month,20
+Tomatoes,Retail selling price,"Tomatoes - Trusses=Vine/""Grappes""",€/100Kg,Month,20
 Tomatoes for processing,Farmgate price,Tomatoes for processing - All types and varieties,€/100Kg,Year,5
 Water Melons,Ex-packaging station price,Water Melons - All types and varieties,€/100Kg,Month,116
 Water Melons,Ex-packaging station price,Water Melons - All types and varieties,€/100Kg,Week,395
