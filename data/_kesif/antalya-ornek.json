@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-11",
+ "tarih": "2026-12-12",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/cc639562-f691-4321-94c0-3fb7708b75f7_11.12.2026.pdf",
-  "PdfDate": "11.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/e8cf6bf4-af9e-4b25-860e-ba70b7caa6d5_12.12.2026.pdf",
+  "PdfDate": "12.12.2026"
  },
  "satir": [
   {
@@ -10,8 +10,8 @@
    "v": "Biber(Dolma)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 70.0,
-   "avg": 55.0
+   "hi": 80.0,
+   "avg": 60.0
   },
   {
    "tur": "SEBZE",
@@ -25,17 +25,17 @@
    "tur": "SEBZE",
    "v": "Biber (Çarli)",
    "u": "KG",
-   "lo": 25.0,
-   "hi": 45.0,
-   "avg": 35.0
+   "lo": 30.0,
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
    "v": "Biber (Kapya)",
    "u": "KG",
-   "lo": 45.0,
-   "hi": 90.0,
-   "avg": 67.5
+   "lo": 50.0,
+   "hi": 100.0,
+   "avg": 75.0
   },
   {
    "tur": "SEBZE",
@@ -49,17 +49,17 @@
    "tur": "SEBZE",
    "v": "Biber (Sivri)",
    "u": "KG",
-   "lo": 25.0,
-   "hi": 65.0,
-   "avg": 45.0
+   "lo": 35.0,
+   "hi": 70.0,
+   "avg": 52.5
   },
   {
    "tur": "SEBZE",
    "v": "Biber (Üçburun)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 75.0,
-   "avg": 57.5
+   "hi": 80.0,
+   "avg": 60.0
   },
   {
    "tur": "SEBZE",
@@ -98,8 +98,8 @@
    "v": "Domates (Pembe)",
    "u": "KG",
    "lo": 45.0,
-   "hi": 90.0,
-   "avg": 67.5
+   "hi": 80.0,
+   "avg": 62.5
   },
   {
    "tur": "SEBZE",
@@ -138,8 +138,8 @@
    "v": "Hıyar",
    "u": "KG",
    "lo": 80.0,
-   "hi": 120.0,
-   "avg": 100.0
+   "hi": 130.0,
+   "avg": 105.0
   },
   {
    "tur": "SEBZE",
@@ -242,8 +242,8 @@
    "v": "Marul (Aysberk)",
    "u": "ADET",
    "lo": 45.0,
-   "hi": 90.0,
-   "avg": 67.5
+   "hi": 95.0,
+   "avg": 70.0
   },
   {
    "tur": "SEBZE",
@@ -313,17 +313,17 @@
    "tur": "SEBZE",
    "v": "Patlıcan",
    "u": "KG",
-   "lo": 40.0,
-   "hi": 90.0,
-   "avg": 65.0
+   "lo": 50.0,
+   "hi": 100.0,
+   "avg": 75.0
   },
   {
    "tur": "SEBZE",
    "v": "Patlıcan (Topak)",
    "u": "KG",
-   "lo": 40.0,
-   "hi": 90.0,
-   "avg": 65.0
+   "lo": 50.0,
+   "hi": 100.0,
+   "avg": 75.0
   },
   {
    "tur": "SEBZE",
@@ -474,8 +474,8 @@
    "v": "Çilek",
    "u": "KG",
    "lo": 150.0,
-   "hi": 300.0,
-   "avg": 225.0
+   "hi": 350.0,
+   "avg": 250.0
   },
   {
    "tur": "MEYVE",
