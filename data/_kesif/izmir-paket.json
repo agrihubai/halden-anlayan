@@ -10,7 +10,7 @@
   "num_tags": 2,
   "id": "39f883f1-5627-4ec0-b424-8f65baf01969",
   "metadata_created": "2020-09-01T09:29:52.786668",
-  "metadata_modified": "2026-12-21T23:00:45.053144",
+  "metadata_modified": "2026-12-22T23:00:04.355324",
   "author": "İzBB Sebze Halleri Şube Müdürlüğü",
   "author_email": "acikveri@bizizmir.com",
   "state": "active",
@@ -22,8 +22,8 @@
     "mimetype": null,
     "cache_url": null,
     "tracking_summary": {
-     "total": 709,
-     "recent": 7
+     "total": 710,
+     "recent": 8
     },
     "hash": "",
     "description": "Güncel sebze ve meyve hal fiyatları bilgisini içeren web sayfası.",
@@ -74,8 +74,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 30,
-     "recent": 3
+     "total": 31,
+     "recent": 1
     },
     "hash": "",
     "description": "2007 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -464,7 +464,7 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 190,
+     "total": 191,
      "recent": 2
     },
     "hash": "",
@@ -490,7 +490,7 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 46,
+     "total": 47,
      "recent": 2
     },
     "hash": "",
@@ -516,8 +516,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 164,
-     "recent": 4
+     "total": 166,
+     "recent": 5
     },
     "hash": "",
     "description": "2024 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -530,9 +530,9 @@
     "created": "2024-01-03T07:48:33.194665",
     "state": "active",
     "mimetype_inner": null,
-    "last_modified": "2026-12-21T22:15:08.508406",
+    "last_modified": "2026-12-22T22:15:09.249504",
     "position": 19,
-    "revision_id": "29c10ffc-32a5-4991-b784-2b4cd3d483a6",
+    "revision_id": "d89c1c10-9959-4b6c-a401-5ecaca6107a9",
     "url_type": null,
     "id": "71ab2fea-f2f5-4401-85cf-dba09baf5135",
     "resource_type": null,
@@ -542,6 +542,6 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 60,
-     "recent": 8
+     "total": 61,
+     "recent": 9
     },
