@@ -1,20 +1,7 @@
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Kiwis+Hayward&beginDate=01%2F01%2F2006&endDate=23%2F12%2F2026 -> 0
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Organic-Apples&beginDate=01%2F01%2F2006&endDate=23%2F12%2F2026 -> 0
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Organic-Nectarines&beginDate=01%2F01%2F2006&endDate=23%2F12%2F2026 -> 0
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Organic-Peaches&beginDate=01%2F01%2F2006&endDate=23%2F12%2F2026 -> 0
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Organic-Tomatoes&beginDate=01%2F01%2F2006&endDate=23%2F12%2F2026 -> 0
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Ware+potatoes%2C+size+that+do+not+pass+a+square+mesh+of+35+mm+x+35+mm+but+can+pass+a+square+mesh+of+75+mm+x+75+mm%2C+in+packages+below+10+kg&beginDate=01%2F01%2F2006&endDate=23%2F12%2F2026 -> 0
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Courgettes&beginDate=12%2F10%2F2026&endDate=23%2F12%2F2026 -> 10
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Cucumbers&beginDate=12%2F10%2F2026&endDate=23%2F12%2F2026 -> 20
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Egg+Plants&beginDate=12%2F10%2F2026&endDate=23%2F12%2F2026 -> 10
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Peppers&beginDate=12%2F10%2F2026&endDate=23%2F12%2F2026 -> 10
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Tomatoes&beginDate=12%2F10%2F2026&endDate=23%2F12%2F2026 -> 66
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Apples&beginDate=12%2F10%2F2026&endDate=23%2F12%2F2026 -> 125
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Apples+for+processing&beginDate=06%2F08%2F2026&endDate=23%2F12%2F2026 -> 2
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Apricots&beginDate=29%2F06%2F2026&endDate=23%2F12%2F2026 -> 22
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Asparagus&beginDate=11%2F05%2F2026&endDate=23%2F12%2F2026 -> 10
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Avocados&beginDate=12%2F10%2F2026&endDate=23%2F12%2F2026 -> 14
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Bananas&beginDate=12%2F10%2F2026&endDate=23%2F12%2F2026 -> 22
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Beans&beginDate=12%2F10%2F2026&endDate=23%2F12%2F2026 -> 10
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Cabbage&beginDate=12%2F10%2F2026&endDate=23%2F12%2F2026 -> 10
+Courgettes deneme 1: HTTP Error 504: Gateway Timeout
+Courgettes deneme 2: HTTP Error 504: Gateway Timeout
+Courgettes deneme 3: The read operation timed out
+Cucumbers deneme 1: The read operation timed out
+Cucumbers deneme 2: HTTP Error 504: Gateway Timeout
+Cucumbers deneme 3: The read operation timed out
 süre doldu, kalan ürünler bir sonraki çalıştırmaya kaldı
