@@ -1,7 +1,10 @@
 Courgettes deneme 1: The read operation timed out
 Courgettes deneme 2: The read operation timed out
-https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Courgettes&beginDate=19%2F10%2F2026&endDate=25%2F12%2F2026 -> 10
-Cucumbers deneme 1: The read operation timed out
+Courgettes deneme 3: HTTP Error 504: Gateway Timeout
+Cucumbers deneme 1: HTTP Error 504: Gateway Timeout
 Cucumbers deneme 2: HTTP Error 504: Gateway Timeout
-Cucumbers deneme 3: The read operation timed out
+Cucumbers deneme 3: HTTP Error 504: Gateway Timeout
+Egg Plants deneme 1: HTTP Error 504: Gateway Timeout
+Egg Plants deneme 2: The read operation timed out
+Egg Plants deneme 3: The read operation timed out
 süre doldu, kalan ürünler bir sonraki çalıştırmaya kaldı
