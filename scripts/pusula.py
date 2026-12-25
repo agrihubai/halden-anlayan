@@ -48,7 +48,7 @@ for f in sorted(glob.glob(H+'urun/*.json')):
         yil=[]
         for y in range(3,-1,-1):
             yil.append(round(sum(w[d][0] for d in win(last-timedelta(364*y)) if d in w)/1000))
-        add(c='TR',u=u['tr'],uk=u['k'],t=u['tur'],s=nm if len(S)>1 else 'Tüm tipler',vol=round(vn/1000),old=round(vo/1000),pv=round(tn/1000),
+        add(c='TR',id=u['k']+':'+k,u=u['tr'],uk=u['k'],t=u['tur'],s=nm if len(S)>1 else 'Tüm tipler',vol=round(vn/1000),old=round(vo/1000),pv=round(tn/1000),
             g=r((vn/vo)**(1/3)-1) if vo>0 and no>=8 else None, sh=r(vn/tn) if tn else None, sho=r(vo/to) if to else None,
             p=r(prem(now),2),po=r(prem(old),2),err=r(e/a,2) if a and nw>=12 else None,turn=round(turn/1e6),pr=r(turn/vn,1) if vn else None,mo=[round(x/1000) for x in mo],y=yil,n=len(S),tr=None)
 SON={'TR':last.isoformat()}
@@ -70,12 +70,40 @@ for (g,kod),x in P[0].groupby(['g','kod']):
         return float(q.median()) if len(q)>=3 else None
     q=mon(x); z=mon(m[m.kod==kod]); pp=(z.t/z.kg); pp=pp[pp.index>LM-pd.DateOffset(years=2)]; e=(pp-pp.shift(1)).abs().sum()/pp.iloc[1:].sum() if len(pp)>8 else None
     og=x.groupby('mense').kg.sum().sort_values(ascending=False)
-    add(c='ES',u=N[g][0],uk=N[g][1],t='Meyve' if g[:2]=='F1' else 'Sebze',s=nm.capitalize(),vol=round(vn/1000),old=round(vo/1000),pv=round(prod.kg.sum()/1000),
+    add(c='ES',id=kod,u=N[g][0],uk=N[g][1],t='Meyve' if g[:2]=='F1' else 'Sebze',s=nm.capitalize(),vol=round(vn/1000),old=round(vo/1000),pv=round(prod.kg.sum()/1000),
         g=r((vn/vo)**(1/3)-1) if vo>0 else None,sh=r(vn/prod.kg.sum()),sho=r(vo/prodo.kg.sum()) if len(prodo) else None,p=r(prem(x,prod),2),po=r(prem(o,prodo),2) if len(o) else None,
         err=r(e,2),turn=r(q.t.sum()/1e6,1),pr=r(q.t.sum()/vn,2),mo=[round(float(x[x.d.dt.month==k].kg.sum())/1000) for k in range(1,13)],y=[round(P[i][P[i].kod==kod].kg.sum()/1000) for i in (3,2,1,0)],n=int(prod.kod.nunique()),
         tr=[[k.title(),round(float(v)/vn*100)] for k,v in og.head(4).items()])
+# ---- Endülüs (Junta, haftalık üretici/depo fiyatı; hacim yok)
+SA=None
+for f in sorted(glob.glob(H+'urun/*.json')):
+    u=json.load(open(f)); A=(u['almeria'] or {}).get('seriler') or {}
+    if A:
+        z=max(D(v[-1][0]) for v in A.values()); SA=max(SA or z,z)
+SON['AN']=SA.isoformat()
+for f in sorted(glob.glob(H+'urun/*.json')):
+    u=json.load(open(f)); A=(u['almeria'] or {}).get('seriler') or {}; best={}
+    for k,v in A.items():
+        tip,cat,pos=k.split(' · '); w={D(a):b for a,b in v if b and b>0}; n=sum(d>SA-timedelta(364) for d in w)
+        if n>=12 and (n,cat=='I')>best.get(tip,((0,False),))[0]: best[tip]=((n,cat=='I'),k,pos,w,cat)
+    for tip,(_,k,pos,w,cat) in best.items():
+        yil=lambda b:[d for d in w if SA-timedelta(364*(b+1))<d<=SA-timedelta(364*b)]
+        def prem(ds):
+            q=[]
+            for d in ds:
+                o=[x[3][d] for t,x in best.items() if t!=tip and x[2]==pos and d in x[3]]
+                if o: q.append(w[d]/(sum(o)/len(o)))
+            return med(q) if len(q)>=8 else None
+        now=yil(0); q=[w[d]/w[d-timedelta(364*3)] for d in now if d-timedelta(364*3) in w]
+        e=a=0
+        for d in w:
+            if d>SA-timedelta(728) and d-timedelta(28) in w: e+=abs(w[d]-w[d-timedelta(28)]); a+=w[d]
+        mo=[[w[d] for d in now if d.month==m] for m in range(1,13)]
+        add(c='AN',id=u['k']+':'+k,u=u['tr'],uk=u['k'],t=u['tur'],s=tip.capitalize(),det=cat+' · '+{'almacen':'depo teslimi','alhondiga':'alhóndiga (mezat)','arbol':'ağaçta','campo':'tarlada'}.get(pos,pos),vol=None,old=None,pv=None,
+            g=r(med(q)**(1/3)-1) if len(q)>=8 else None,sh=None,sho=None,p=r(prem(now),2),po=r(prem(yil(3)),2),err=r(e/a,2) if a else None,turn=None,pr=r(sum(w[d] for d in now)/len(now),2),
+            mo=[round(sum(x)/len(x),2) if x else 0 for x in mo],y=[],n=len(best),tr=None)
 MIN={'TR':1000,'ES':200}
-keep=[x for x in out if x['vol']>=MIN[x['c']] and x['g'] is not None and x['old']>=MIN[x['c']]*.1]
+keep=[x for x in out if (x['c']=='AN' and x['g'] is not None) or x['c']!='AN' and x['vol']>=MIN[x['c']] and x['g'] is not None and x['old']>=MIN[x['c']]*.1]
 print('segment:',len(keep))
 if min(sum(x['c']==c for x in keep) for c in MIN)<50: sys.exit('HATA: beklenenden az segment; eski veri korunuyor')
 # ---- bağlantılar

@@ -1,0 +1,58 @@
+name: TimesFM sınavı ve tahmini
+
+# Her salı: TimesFM 2.5'i bütün uygun segmentlerde basit yöntemlerle yarıştırır (scripts/tahmin.py).
+# Ücretsizdir: açık model GitHub'ın kendi makinesinde çalışır, API anahtarı yoktur.
+on:
+  schedule:
+    - cron: "17 5 * * 2"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["scripts/tahmin.py", ".github/workflows/pusula-tahmin.yml"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: pusula-tahmin
+  cancel-in-progress: false
+
+jobs:
+  tahmin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: timesfm-2.5-200m
+      - name: Paketler
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "timesfm==2.0.2" "pandas>=2.2,<4"
+      - run: python scripts/pusula.py
+      - run: python scripts/tahmin.py
+      - name: Kaydet
+        run: |
+          git config user.name "agrihubai-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --mixed origin/main
+            git add pusula/tahmin.json pusula/veri.json
+            if git diff --cached --quiet; then echo "Değişiklik yok."; exit 0; fi
+            git commit -q -m "TimesFM sınavı güncellendi"
+            if git push -q origin HEAD:main; then exit 0; fi
+            sleep 15
+          done
+          exit 1
+      - name: Zamanlanmış işi canlı tut
+        if: always() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/pusula-tahmin.yml/enable" || true
