@@ -1,0 +1,61 @@
+name: Segment Pusulası'nı güncelle
+
+# Her pazartesi: segment göstergelerini yeniden hesaplar, FAO yeni veri yayımladıysa dünya verisini çeker.
+# Ücretsizdir; API anahtarı ya da yapay zekâ kullanmaz.
+on:
+  schedule:
+    - cron: "47 4 * * 1"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["scripts/pusula.py", "scripts/fao.py", ".github/workflows/pusula.yml"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: pusula
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q "pandas>=2.2,<4"
+      - name: Türkiye ve Madrid segmentleri
+        run: python scripts/pusula.py
+      - name: Dünya verisi (FAO)
+        id: fao
+        continue-on-error: true
+        run: python scripts/fao.py
+      - name: Değiştiyse kaydet
+        run: |
+          git config user.name "agrihubai-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --mixed origin/main
+            git add pusula/veri.json
+            if [ -f pusula/dunya.json ]; then git add pusula/dunya.json; fi
+            if git diff --cached --quiet; then echo "Yeni veri yok."; exit 0; fi
+            git commit -q -m "Segment Pusulası güncellendi"
+            if git push -q origin HEAD:main; then exit 0; fi
+            echo "İtme reddedildi, yeniden deneniyor ($i)"; sleep 15
+          done
+          exit 1
+      - name: Zamanlanmış işi canlı tut
+        if: always() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/pusula.yml/enable" || true
+      - name: FAO çekilemediyse haber ver
+        if: steps.fao.outcome == 'failure'
+        run: |
+          echo "::error::FAO verisi çekilemedi. Türkiye ve Madrid güncellendi; ayrıntı 'Dünya verisi (FAO)' adımında."
+          exit 1
