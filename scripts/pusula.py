@@ -17,11 +17,13 @@ r=lambda x,n=3: None if x is None else round(x,n)
 out=[]
 def add(**k): out.append(k)
 # ---- Türkiye
+sys.path.insert(0,str(ROOT/'scripts'))
+import pusula_segment
+HKS=pusula_segment.oku()
 for f in sorted(glob.glob(H+'urun/*.json')):
-    u=json.load(open(f)); S=(u['hks'] or {}).get('segmentler') or {}
-    names={s['k']:s['tr'] for s in u['segmentler']}
-    W={k:{D(x[0]):(x[1],x[2]) for x in v} for k,v in S.items()}
-    if not W: continue
+    u=json.load(open(f)); S=HKS.get(u['k'])
+    if not S: continue
+    W={k:v['w'] for k,v in S.items()}
     last=max(max(w) for w in W.values()); last-=timedelta(7)   # son tam hafta
     win=lambda e:[e-timedelta(7*i) for i in range(52)]
     now,old=win(last),win(last-timedelta(364*3))
@@ -44,11 +46,10 @@ for f in sorted(glob.glob(H+'urun/*.json')):
             if d in w and p in w: e+=abs(w[d][1]-w[p][1]); a+=w[d][1]
         turn=sum(w[d][0]*w[d][1] for d in now if d in w)
         mo=[sum(w[d][0] for d in now if d in w and d.month==m) for m in range(1,13)]
-        nm=names.get(k) or ' / '.join(x.title() for x in (u['hks']['adlar'].get(k) or [k])[:2])
         yil=[]
         for y in range(3,-1,-1):
             yil.append(round(sum(w[d][0] for d in win(last-timedelta(364*y)) if d in w)/1000))
-        add(c='TR',id=u['k']+':'+k,u=u['tr'],uk=u['k'],t=u['tur'],s=nm if len(S)>1 else 'Tüm tipler',vol=round(vn/1000),old=round(vo/1000),pv=round(tn/1000),
+        add(c='TR',id=u['k']+':'+k,u=u['tr'],uk=u['k'],t=u['tur'],s=S[k]['ad'] if len(S)>1 else 'Tüm tipler',b=S[k]['b'] if len(S)>1 else 0,vol=round(vn/1000),old=round(vo/1000),pv=round(tn/1000),
             g=r((vn/vo)**(1/3)-1) if vo>0 and no>=8 else None, sh=r(vn/tn) if tn else None, sho=r(vo/to) if to else None,
             p=r(prem(now),2),po=r(prem(old),2),err=r(e/a,2) if a and nw>=12 else None,turn=round(turn/1e6),pr=r(turn/vn,1) if vn else None,mo=[round(x/1000) for x in mo],y=yil,n=len(S),tr=None)
 SON={'TR':last.isoformat()}

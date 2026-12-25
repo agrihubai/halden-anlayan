@@ -8,7 +8,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["scripts/tahmin.py", ".github/workflows/pusula-tahmin.yml"]
+    paths: ["scripts/tahmin.py", "scripts/pusula_segment.py", ".github/workflows/pusula-tahmin.yml"]
 
 permissions:
   contents: write

@@ -8,7 +8,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["scripts/pusula.py", "scripts/fao.py", ".github/workflows/pusula.yml"]
+    paths: ["scripts/pusula.py", "scripts/pusula_segment.py", "scripts/fao.py", ".github/workflows/pusula.yml"]
 
 permissions:
   contents: write

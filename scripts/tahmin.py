@@ -14,7 +14,9 @@ SEG=json.loads((ROOT/'pusula'/'veri.json').read_text('utf-8'))['seg']; D=date.fr
 def haftalik(rows):
     s=pd.Series({pd.Timestamp(a):b for a,b in rows if b and b>0}).sort_index()
     return s.reindex(pd.date_range(s.index[0],s.index[-1],freq='7D'))
-docs={}; seri={}
+sys.path.insert(0,str(ROOT/'scripts'))
+import pusula_segment
+HKS=pusula_segment.oku(); docs={}; seri={}
 mm=pd.concat([pd.read_csv(f,dtype={'kod':str}) for f in glob.glob(str(H/'ham/mercamadrid/*.gz'))]); mm=mm[(mm.kg>0)&(mm.fiyat>0)]
 mm=mm.assign(t=mm.kg*mm.fiyat,d=pd.to_datetime(mm.d)).groupby(['kod','d'])[['t','kg']].sum(); mm=mm.t/mm.kg
 for x in SEG:
@@ -22,7 +24,7 @@ for x in SEG:
     if x['c']=='ES': s=mm[x['id']]; s=s.reindex(pd.date_range(s.index[0],s.index[-1],freq='MS'))
     else:
         u,k=x['id'].split(':',1); d=docs.setdefault(u,json.loads((H/'urun'/f'{u}.json').read_text('utf-8')))
-        rows=[(r[0],r[2]) for r in d['hks']['segmentler'][k]] if x['c']=='TR' else d['almeria']['seriler'][k]
+        rows=[(a,b[1]) for a,b in HKS[u][k]['w'].items()] if x['c']=='TR' else d['almeria']['seriler'][k]
         s=haftalik(rows)
         if x['c']=='TR': s=s.iloc[:-1]            # son hafta tamamlanmamış olabilir
     seri[key]=s
