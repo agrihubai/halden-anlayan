@@ -10,7 +10,7 @@
   "num_tags": 2,
   "id": "39f883f1-5627-4ec0-b424-8f65baf01969",
   "metadata_created": "2020-09-01T09:29:52.786668",
-  "metadata_modified": "2026-12-23T22:59:24.410295",
+  "metadata_modified": "2026-12-24T23:00:43.828081",
   "author": "İzBB Sebze Halleri Şube Müdürlüğü",
   "author_email": "acikveri@bizizmir.com",
   "state": "active",
@@ -22,8 +22,8 @@
     "mimetype": null,
     "cache_url": null,
     "tracking_summary": {
-     "total": 714,
-     "recent": 12
+     "total": 715,
+     "recent": 13
     },
     "hash": "",
     "description": "Güncel sebze ve meyve hal fiyatları bilgisini içeren web sayfası.",
@@ -530,9 +530,9 @@
     "created": "2024-01-03T07:48:33.194665",
     "state": "active",
     "mimetype_inner": null,
-    "last_modified": "2026-12-23T22:15:08.564734",
+    "last_modified": "2026-12-24T22:15:09.291365",
     "position": 19,
-    "revision_id": "3ceae653-8d54-415e-8a97-c5a94fc877ef",
+    "revision_id": "a0ba6bbb-3f36-470a-8336-00c4fb29e183",
     "url_type": null,
     "id": "71ab2fea-f2f5-4401-85cf-dba09baf5135",
     "resource_type": null,

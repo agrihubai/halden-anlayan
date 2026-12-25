@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-14",
+ "tarih": "2026-12-15",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/590a5c9e-c527-4adf-8e67-ce4385a911ab_14.12.2026.pdf",
-  "PdfDate": "14.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/f87b72f3-985f-419c-a0ab-33620e9531b3_15.12.2026.pdf",
+  "PdfDate": "15.12.2026"
  },
  "satir": [
   {
@@ -153,9 +153,9 @@
    "tur": "SEBZE",
    "v": "Ispanak",
    "u": "KG",
-   "lo": 25.0,
-   "hi": 50.0,
-   "avg": 37.5
+   "lo": 40.0,
+   "hi": 80.0,
+   "avg": 60.0
   },
   {
    "tur": "SEBZE",
@@ -210,16 +210,16 @@
    "v": "Lahana (Beyaz)",
    "u": "KG",
    "lo": 10.0,
-   "hi": 20.0,
-   "avg": 15.0
+   "hi": 30.0,
+   "avg": 20.0
   },
   {
    "tur": "SEBZE",
    "v": "Lahana (Kırmızı)",
    "u": "KG",
    "lo": 10.0,
-   "hi": 20.0,
-   "avg": 15.0
+   "hi": 35.0,
+   "avg": 22.5
   },
   {
    "tur": "SEBZE",
@@ -281,9 +281,9 @@
    "tur": "SEBZE",
    "v": "Pancar",
    "u": "KG",
-   "lo": 15.0,
-   "hi": 25.0,
-   "avg": 20.0
+   "lo": 20.0,
+   "hi": 40.0,
+   "avg": 30.0
   },
   {
    "tur": "SEBZE",
@@ -377,9 +377,9 @@
    "tur": "SEBZE",
    "v": "Soğan (Yeşil)",
    "u": "KG",
-   "lo": 75.0,
-   "hi": 150.0,
-   "avg": 112.5
+   "lo": 85.0,
+   "hi": 170.0,
+   "avg": 127.5
   },
   {
    "tur": "SEBZE",
@@ -489,9 +489,9 @@
    "tur": "MEYVE",
    "v": "Amme(Trabzon Hurması)",
    "u": "KG",
-   "lo": 30.0,
-   "hi": 70.0,
-   "avg": 50.0
+   "lo": 40.0,
+   "hi": 80.0,
+   "avg": 60.0
   },
   {
    "tur": "MEYVE",
@@ -561,9 +561,9 @@
    "tur": "MEYVE",
    "v": "Portakal (Meyvelik)",
    "u": "KG",
-   "lo": 10.0,
-   "hi": 25.0,
-   "avg": 17.5
+   "lo": 15.0,
+   "hi": 30.0,
+   "avg": 22.5
   },
   {
    "tur": "İTHAL",
