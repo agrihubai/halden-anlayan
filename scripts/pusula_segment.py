@@ -14,6 +14,7 @@ DUZELT=[(re.compile(a),*b) for a,*b in [
  (r'^KARPUZ CEKIRDEKSIZ','karpuz','cekirdeksiz','Çekirdeksiz'),
  (r'^BEYAZ LAHANA','lahana','beyaz','Beyaz'),(r'^KIRMIZI LAHANA','lahana','kirmizi','Kırmızı'),(r'^KARALAHANA','lahana','kara','Karalahana'),(r'^BRUKSEL','lahana','bruksel','Brüksel lahanası'),
  (r'^HAVUC SIYAH','havuc','siyah','Siyah'),(r'^HAVUC$','havuc','standart','Standart (turuncu)'),
+ (r'^DOMATES CHERRY','domates','ceri','Çeri'),(r'^DOMATES KOKTEYL','domates','kokteyl','Kokteyl'),(r'^DOMATES AYAS','domates','ayas','Ayaş'),(r'^TURP CIN','turp','cin','Çin'),
  (r'^DOMATES PETEMEK','domates','petemek','Petemek (erik)'),(r'^DOMATES YESIL','domates','yesil','Yeşil (turşuluk)'),
  (r'^MUZ MUZ YERLI','muz','yerli','Yerli (Anamur)'),
  (r'^KEREVIZ SAP','kereviz','sap','Sap kerevizi'),(r'^KEREVIZ$','kereviz','kok','Kök kerevizi'),
