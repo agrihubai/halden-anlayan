@@ -8,7 +8,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["scripts/tahmin.py", "scripts/pusula_segment.py", ".github/workflows/pusula-tahmin.yml"]
+    paths: ["scripts/tahmin.py", "scripts/hacim.py", "scripts/pusula_segment.py", ".github/workflows/pusula-tahmin.yml"]
 
 permissions:
   contents: write
@@ -21,7 +21,7 @@ concurrency:
 jobs:
   tahmin:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,6 +37,7 @@ jobs:
           pip install -q "timesfm==2.0.2" "pandas>=2.2,<4"
       - run: python scripts/pusula.py
       - run: python scripts/tahmin.py
+      - run: python scripts/hacim.py
       - name: Kaydet
         run: |
           git config user.name "agrihubai-bot"
@@ -44,7 +45,7 @@ jobs:
           for i in 1 2 3 4 5; do
             git fetch -q origin main
             git reset -q --mixed origin/main
-            git add pusula/tahmin.json pusula/veri.json
+            git add pusula/tahmin.json pusula/veri.json pusula/pazar.json
             if git diff --cached --quiet; then echo "Değişiklik yok."; exit 0; fi
             git commit -q -m "TimesFM sınavı güncellendi"
             if git push -q origin HEAD:main; then exit 0; fi

@@ -57,7 +57,7 @@ small{font-size:13px;color:var(--mut)}#top small{color:#c3dacf}#top #card small{
 const J=f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(f);return r.json()});let X,Wd=null;
 try{X=await J('veri.json')}catch(e){document.getElementById('lead').textContent='Veri yüklenemedi. Sayfayı yenile.';return}
 try{Wd=await J('dunya.json');X.seg.push(...Wd.seg)}catch(e){}
-let Tm=null;try{Tm=await J('tahmin.json')}catch(e){}
+let Tm=null,Pz=null;try{Tm=await J('tahmin.json')}catch(e){}try{Pz=await J('pazar.json')}catch(e){}
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
 nf=(v,d=0)=>v==null?'–':v.toLocaleString('tr-TR',{maximumFractionDigits:d,minimumFractionDigits:d}),pc=v=>v==null?'–':(v<0?'−':'+')+'%'+nf(Math.abs(v)*100),
 fo=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
@@ -82,7 +82,16 @@ v.innerHTML=h};
 const tah=(s,cur)=>{if(s.c=='W'||!Tm)return'';const o=Tm.seg[s.c+'|'+s.id],P=v=>'%'+nf(v*100),es=s.c=='ES',b=o&&(o.ayni<=o.mevsim?['fiyat aynı kalır',o.ayni]:['geçen yılki gibi değişir',o.mevsim]),d=s.c=='TR'?1:2;
 if(!o)return'<h3>Fiyat tahmini</h3><p style="margin:0">Sınav için yeterli kesintisiz veri yok.</p>';
 if(!o.kazandi)return`<h3>Fiyat tahmini</h3><p style="margin:0">Bu segmentte güvenilir tahmin yok. TimesFM geçmişte ${P(o.tfm)} yanıldı, basit “${b[0]}” yöntemi ${P(b[1])}.</p>`;
-return`<h3>Fiyat tahmini (TimesFM)</h3><ul>${o.tahmin.map(([h,a,m,z])=>`<li>${h} ${es?'ay':'hafta'} sonra: <b>${nf(a,d)}–${nf(z,d)} ${cur}</b>, orta değer ${nf(m,d)}</li>`).join('')}<li>Son fiyat ${nf(o.son,d)} ${cur} (${o.tarih}). Hata: TimesFM ${P(o.tfm)}, “${b[0]}” ${P(b[1])}.</li><li>${o.n} denemede gerçek fiyat ${P(o.kapsama)} oranında bu aralıkta kaldı.</li>${o.surpriz?`<li><b>Sürpriz:</b> son fiyat, ${es?'bir ay':'4 hafta'} önce beklenen aralığın ${o.surpriz>0?'üstünde':'altında'}.</li>`:''}</ul>`};
+return`<h3>Fiyat tahmini (TimesFM)</h3><ul>${o.tahmin.map(([h,a,m,z])=>`<li>Son veriden ${h} ${es?'ay':'hafta'} sonra: <b>${nf(a,d)}–${nf(z,d)} ${cur}</b>, orta değer ${nf(m,d)}</li>`).join('')}<li>Son fiyat ${nf(o.son,d)} ${cur} (${o.tarih}). Hata: TimesFM ${P(o.tfm)}, “${b[0]}” ${P(b[1])}.</li><li>${o.n} denemede gerçek fiyat ${P(o.kapsama)} oranında bu aralıkta kaldı.</li>${o.surpriz?`<li><b>Sürpriz:</b> son fiyat, ${es?'bir ay':'4 hafta'} önce beklenen aralığın ${o.surpriz>0?'üstünde':'altında'}.</li>`:''}</ul>`};
+const by=(v,f)=>v>=1e9?nf(v/1e9,1)+' milyar '+f:v>=1e6?nf(v/1e6,v<1e7?1:0)+' milyon '+f:nf(v/1e3)+' bin '+f,tn=v=>v>=1e9?nf(v/1e9,2)+' milyon ton':v>=1e7?nf(v/1e6)+' bin ton':v>=1e6?nf(v/1e6,1)+' bin ton':nf(v/1e3)+' ton',
+gun=d=>{const[y,m,g]=d.split('-');return`${+g}.${+m}.${y}`};
+const fiy=(s,cur)=>{if(!s.h||!s.hs)return'';const o=Tm&&Tm.seg[s.c+'|'+s.id],t=o&&o.kazandi&&o.tarih==s.hs[0]?o.tahmin:null,es=s.c=='ES',d=s.c=='TR'?1:2,n=s.h.length,X1=n-1+(t?t[t.length-1][0]:0),W=340,H=120,mx=Math.max(...s.h.filter(v=>v!=null),...(t?t.map(r=>r[3]):[])),x=i=>4+i/X1*(W-8),y=v=>H-4-v/mx*(H-22);
+let p='',b=0;s.h.forEach((v,i)=>{if(v==null)b=0;else{p+=(b?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);b=1}});const l=n-1,B=t?[[0,s.hs[1],s.hs[1],s.hs[1]],...t]:[];
+return`<h3>Hal fiyatı: ${nf(s.hs[1],d)} ${cur}/kg</h3><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Fiyatın seyri"><line x1="4" x2="${W-4}" y1="${H-4}" y2="${H-4}" stroke="var(--line)"/>${t?`<path d="M${B.map(r=>x(l+r[0])+' '+y(r[3])).join('L')}L${[...B].reverse().map(r=>x(l+r[0])+' '+y(r[1])).join('L')}Z" fill="#f2c230" opacity=".45"/><path d="M${B.map(r=>x(l+r[0])+' '+y(r[2])).join('L')}" fill="none" stroke="var(--red)" stroke-width="2.5"/>`:''}<path d="${p}" fill="none" stroke="#2f8f62" stroke-width="2.5" stroke-linejoin="round"/><text x="4" y="13" font-size="13" fill="var(--mut)">en yüksek ${nf(mx,d)} ${cur}</text></svg><small>${es?'Son 24 ay':'Son 52 hafta'}, son veri ${es?gun(s.hs[0]).slice(gun(s.hs[0]).indexOf('.')+1):gun(s.hs[0])+' haftası'}.${t?' Sarı alan TimesFM tahmin aralığı.':''}</small>`};
+const paz=(s,cur)=>{if(!Pz||s.c=='AN'||s.c=='W')return'';const r=Pz.seg[s.c+'|'+s.id];if(!r)return'<h3>Pazar büyüklüğü tahmini</h3><p style="margin:0">Sınav için yeterli veri yok.</p>';
+const AY=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'],[py,pm]=Pz.son[s.c].split('-').map(Number),b0=pm-1+(s.c=='ES'?1:0),et=i=>AY[(b0+i)%12]+' '+(py+Math.floor((b0+i)/12)),don=k=>et(0)+' – '+et(k-(s.c=='ES'?1:0));
+const ad=['TimesFM','son dönem kadar','geçen yıl × büyüme'],L=[];for(const[o,t,f]of[['h','Hacim',tn],['d','Değer',v=>by(v,cur)]])for(const[a,g]of[['3','3 ay ('+don(3)+')'],['12','12 ay ('+don(12)+')']]){const q=r[o]&&r[o][a];if(q)L.push(`<li>${t}, ${g}: ${q[4]>.4?'güvenilir tahmin yok':`<b>${f(q[0])}</b> <small>(${f(q[1])} – ${f(q[2])})</small>${q[3]>0&&Math.abs(q[0]/q[3]-1)>=.005?`, geçen yılın aynı dönemine göre ${pc(q[0]/q[3]-1)}`:''}`}<br><small>Yöntem: ${ad[q[5]]}. Geçmiş hata %${nf(q[4]*100)}${q[5]?`, TimesFM %${nf(q[6]*100)}`:`, basit yöntem %${nf(q[7]*100)}`}.</small></li>`)}
+return`<h3>Pazar büyüklüğü tahmini</h3><ul>${L.join('')}</ul><small>Yalnız ${s.c=='TR'?'hallerden':'Mercamadrid’den'} geçen mal. Değer cari fiyatladır, enflasyon dahildir.</small>`};
 const card=()=>{const s=X.seg[S.sel];if(!s){$('card').innerHTML='<h2>Sonuç yok</h2><p>Aramayı veya ürün süzgecini değiştir.</p>';return}
 const w=s.c=='W',an=s.c=='AN',mm=Math.max(...s.mo,1),q=Q[s.q],cur=s.c=='TR'?'TL':'€',A='OŞMNMHTAEEKA',ay=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'],pk=ay[s.mo.indexOf(mm)],n=[];
 n.push(an?`Fiyatı 3 yıl önceki aynı haftalara göre yılda ortalama ${pc(s.g)} değişti (enflasyon düşülmedi).`:w?`Ekili alan 5 yılda ${nf(s.old)} hektardan ${nf(s.area)} hektara ${s.area>=s.old?'çıktı':'indi'}.`:`Hacim 3 yılda ${nf(s.old)} tondan ${nf(s.vol)} tona ${s.vol>=s.old?'çıktı':'indi'}.`);
@@ -95,7 +104,9 @@ $('card').innerHTML=`<small>${E(s.u)} · ${({TR:'Türkiye halleri',AN:'Endülüs
 <div class="kf"><div><b>${pc(s.g)}</b><span>${an?'yıllık fiyat artışı':w?'yıllık alan büyümesi':'yıllık hacim büyümesi'}</span></div><div><b>${s.p==null?'–':nf(s.p,2)+'×'}</b><span>${w?'verim, dünya ortalamasına göre':'fiyat primi'}</span></div><div><b>${nf(s.pr,s.c=='ES'||an?2:1)} ${w?'t/ha':cur}</b><span>${w?'ortalama verim, 3 yıl':'ortalama kg fiyatı, 12 ay'}</span></div></div>
 <ul>${n.map(t=>`<li>${t}</li>`).join('')}</ul>
 <h3>${w?`Ekili alan, ${Wd.yil-11}–${Wd.yil}`:(an?'En pahalı ay: ':'En yoğun ay: ')+pk}</h3><div class="mo">${s.mo.map((v,i)=>`<i style="height:${Math.max(2,v/mm*100)}%" title="${w?Wd.yil-11+i:ay[i]}: ${nf(v,an?2:0)} ${an?'€/kg':w?'ha':'ton'}"></i>`).join('')}</div><div class="mt">${(w?s.mo.map((_,i)=>String(Wd.yil-11+i).slice(2)):[...A]).map(c=>`<span>${c}</span>`).join('')}</div>
+${s.c=='W'?'':fiy(s,cur)}
 ${tah(s,cur)}
+${paz(s,cur)}
 ${s.tr?`<h3>Nereden geliyor?</h3><p style="margin:0">${s.tr.map(([k,v])=>E(k)+' %'+v).join(' · ')}</p>`:''}
 ${P.length?`<h3>Bilinen sorunlar</h3><ul>${P.slice(0,4).map(([t,r])=>`<li><a href="https://github.com/agrihubai/agrigap/blob/main/${E(r)}">${E(t)}</a></li>`).join('')}</ul>`:''}
 ${G.length?`<h3>Transfer Atlas'taki özellikler</h3><ul>${G.slice(0,4).map(([t,r])=>`<li>${E(t)} <small>${E(r)}</small></li>`).join('')}</ul>`:''}
@@ -110,7 +121,7 @@ $('mTR').onclick=()=>{S.c='TR';S.n=25;all(1)};$('mAN').onclick=()=>{S.c='AN';S.n
 $('map').onclick=e=>{const i=e.target.dataset.i;if(i){S.sel=+i;map();card();list()}};
 $('list').onclick=e=>{const b=e.target.closest('button');if(b){S.sel=+b.dataset.i;map();card();list();$('card').scrollIntoView({block:'nearest'})}};
 $('son').textContent=`Son veri: Türkiye ${X.son.TR} haftası, Endülüs ${X.son.AN} haftası, Madrid ${X.son.ES.slice(0,7)}${Wd?', FAO '+Wd.yil:''}.`;
-if(Tm){const v=Object.values(Tm.ozet),t=v.reduce((a,o)=>a+o.sinav,0),k=v.reduce((a,o)=>a+o.kazandi,0);$('tz').textContent=`TimesFM fiyat tahmini son 2 yılın verisiyle sınandı: ${t} segmentin ${k} tanesinde basit yöntemleri en az %10 farkla geçti. Tahmin yalnız onlarda gösterilir; yatırım tavsiyesi değildir.`}
+if(Tm){const v=Object.values(Tm.ozet),t=v.reduce((a,o)=>a+o.sinav,0),k=v.reduce((a,o)=>a+o.kazandi,0);$('tz').textContent=(Pz?`Hacim ve değer tahmininde TimesFM, ${Object.values(Pz.ozet).reduce((a,o)=>a+o.sinav,0)} sınavın ${Object.values(Pz.ozet).reduce((a,o)=>a+o.kazandi,0)} tanesini kazandı; ötekilerde iyi olan basit yöntem kullanılır. `:'')+`TimesFM fiyat tahmini son 2 yılın verisiyle sınandı: ${t} segmentin ${k} tanesinde basit yöntemleri en az %10 farkla geçti. Tahmin yalnız onlarda gösterilir; yatırım tavsiyesi değildir.`}
 const ro=new ResizeObserver(map);
 const start=d=>{if(d&&d.w)S=d;if(S.c=='W'&&!Wd)S.c='TR';$('q').value=S.q;ws();all(1);ro.observe($('map'))},hot=window.claude?.hot;
 hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);

@@ -107,6 +107,20 @@ MIN={'TR':1000,'ES':200}
 keep=[x for x in out if (x['c']=='AN' and x['g'] is not None) or x['c']!='AN' and x['vol']>=MIN[x['c']] and x['g'] is not None and x['old']>=MIN[x['c']]*.1]
 print('segment:',len(keep))
 if min(sum(x['c']==c for x in keep) for c in MIN)<50: sys.exit('HATA: beklenenden az segment; eski veri korunuyor')
+# ---- son 52 haftanın (Madrid: 24 ayın) fiyatı, kart grafiği için
+MF=m.assign(t=m.kg*m.fiyat).groupby(['kod','d'])[['t','kg']].sum(); MF=MF.t/MF.kg
+AW={}
+for f in glob.glob(H+'urun/*.json'):
+    u=json.load(open(f))
+    for k,v in ((u['almeria'] or {}).get('seriler') or {}).items(): AW[u['k']+':'+k]={D(a):b for a,b in v if b}
+for x in keep:
+    if x['c']=='ES': g=MF[x['id']]; ds=pd.date_range(end=LM,periods=24,freq='MS'); q=[(d.date(),None if pd.isna(z:=g.get(d)) else round(float(z),2)) for d in ds]
+    else:
+        e=D(SON[x['c']]); ds=[e-timedelta(7*i) for i in range(51,-1,-1)]
+        if x['c']=='TR': a,b=x['id'].split(':',1); w={d:v[1] for d,v in HKS[a][b]['w'].items()}
+        else: w=AW[x['id']]
+        q=[(d,None if w.get(d) is None else round(w[d],2 if x['c']=='AN' else 1)) for d in ds]
+    x['h']=[v for _,v in q]; z=[(d,v) for d,v in q if v is not None]; x['hs']=[z[-1][0].isoformat(),z[-1][1]] if z else None
 # ---- bağlantılar
 T=uzak('agrigap/main/core/targets.json'); T=T if isinstance(T,list) else next(v for v in T.values() if isinstance(v,list))
 AG={'Avokado':['avokado'],'Biber':['biber'],'Brokoli & karnabahar':['brokoli','karnabahar'],'Domates':['domates'],'Elma':['elma'],'Enginar':['enginar'],'Hıyar':['hiyar'],'Ispanak':['ispanak'],'Kavun':['kavun'],'Marul':['marul'],'Muz':['muz'],'Nar':['nar'],'Patates':['patates'],'Portakal':['portakal'],'Sarımsak':['sarimsak'],'Trabzon hurması':['cennet-elmasi'],'Çilek':['cilek'],'Üzüm':['uzum'],'İncir':['incir']}
