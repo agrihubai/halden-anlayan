@@ -10,7 +10,7 @@
   "num_tags": 2,
   "id": "39f883f1-5627-4ec0-b424-8f65baf01969",
   "metadata_created": "2020-09-01T09:29:52.786668",
-  "metadata_modified": "2026-12-24T23:00:43.828081",
+  "metadata_modified": "2026-12-25T23:02:07.808387",
   "author": "İzBB Sebze Halleri Şube Müdürlüğü",
   "author_email": "acikveri@bizizmir.com",
   "state": "active",
@@ -412,8 +412,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 74,
-     "recent": 2
+     "total": 75,
+     "recent": 3
     },
     "hash": "",
     "description": "2020 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -438,8 +438,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 73,
-     "recent": 2
+     "total": 74,
+     "recent": 3
     },
     "hash": "",
     "description": "2021 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -464,8 +464,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 192,
-     "recent": 3
+     "total": 193,
+     "recent": 4
     },
     "hash": "",
     "description": "2022 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -490,8 +490,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 48,
-     "recent": 3
+     "total": 49,
+     "recent": 4
     },
     "hash": "",
     "description": "2023 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -516,8 +516,8 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 167,
-     "recent": 6
+     "total": 168,
+     "recent": 7
     },
     "hash": "",
     "description": "2024 Yılı günlük sebze ve meyve hal fiyatlarını içeren CSV dosyası.",
@@ -530,9 +530,9 @@
     "created": "2024-01-03T07:48:33.194665",
     "state": "active",
     "mimetype_inner": null,
-    "last_modified": "2026-12-24T22:15:09.291365",
+    "last_modified": "2026-12-25T22:15:08.722177",
     "position": 19,
-    "revision_id": "a0ba6bbb-3f36-470a-8336-00c4fb29e183",
+    "revision_id": "8f40377e-ea07-4cc1-96dd-09eba811f138",
     "url_type": null,
     "id": "71ab2fea-f2f5-4401-85cf-dba09baf5135",
     "resource_type": null,
@@ -542,6 +542,6 @@
     "mimetype": "text/csv",
     "cache_url": null,
     "tracking_summary": {
-     "total": 62,
-     "recent": 10
-    
+     "total": 63,
+     "recent": 8
+    }
