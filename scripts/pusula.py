@@ -1,6 +1,6 @@
 """Segment Pusulası: hal ve Mercamadrid verisinden segment göstergelerini hesaplar → pusula/veri.json
 Yapay zekâ kullanılmaz; bütün sayılar data/ klasöründeki verilerden sabit kurallarla çıkar."""
-import json,glob,sys,statistics as st,urllib.request
+import json,glob,sys,time,statistics as st,urllib.request
 from pathlib import Path
 from collections import defaultdict
 from datetime import date,timedelta
@@ -10,7 +10,10 @@ H=str(ROOT/'data')+'/'
 OUT=ROOT/'pusula'/'veri.json'
 RAW='https://raw.githubusercontent.com/agrihubai/'
 def uzak(yol):
-    return json.loads(urllib.request.urlopen(RAW+yol,timeout=60).read())
+    for n in range(4):
+        try: return json.loads(urllib.request.urlopen(RAW+yol,timeout=60).read())
+        except Exception as e: print('uyarı:',yol,e); time.sleep(10*(n+1))
+    return None            # ulaşılamadı: önceki bağlantılar korunur
 D=date.fromisoformat
 med=lambda x: st.median(x) if x else None
 r=lambda x,n=3: None if x is None else round(x,n)
@@ -122,16 +125,18 @@ for x in keep:
         q=[(d,None if w.get(d) is None else round(w[d],2 if x['c']=='AN' else 1)) for d in ds]
     x['h']=[v for _,v in q]; z=[(d,v) for d,v in q if v is not None]; x['hs']=[z[-1][0].isoformat(),z[-1][1]] if z else None
 # ---- bağlantılar
-T=uzak('agrigap/main/core/targets.json'); T=T if isinstance(T,list) else next(v for v in T.values() if isinstance(v,list))
+T=uzak('agrigap/main/core/targets.json'); T=[] if T is None else T if isinstance(T,list) else next(v for v in T.values() if isinstance(v,list))
 AG={'Avokado':['avokado'],'Biber':['biber'],'Brokoli & karnabahar':['brokoli','karnabahar'],'Domates':['domates'],'Elma':['elma'],'Enginar':['enginar'],'Hıyar':['hiyar'],'Ispanak':['ispanak'],'Kavun':['kavun'],'Marul':['marul'],'Muz':['muz'],'Nar':['nar'],'Patates':['patates'],'Portakal':['portakal'],'Sarımsak':['sarimsak'],'Trabzon hurması':['cennet-elmasi'],'Çilek':['cilek'],'Üzüm':['uzum'],'İncir':['incir']}
 pb=defaultdict(list)
 for t in T:
     for k in AG.get(t['crop'],[]):
         if t.get('report'): pb[k].append([t['focus'],t['report']])
-A=uzak('transfer-atlas/main/data/atlas_v3.json'); A=A if isinstance(A,list) else next(v for v in A.values() if isinstance(v,list))
+A=uzak('transfer-atlas/main/data/atlas_v3.json'); A=[] if A is None else A if isinstance(A,list) else next(v for v in A.values() if isinstance(v,list))
 AT={'Tomato':['domates'],'Pepper':['biber'],'Cucumber':['hiyar'],'Melon':['kavun'],'Watermelon':['karpuz'],'Eggplant':['patlican'],'Lettuce':['marul'],'Brassica (Broccoli/Cabbage/Cauliflower)':['brokoli','lahana','karnabahar'],'Carrot':['havuc'],'Onion':['sogan']}
 gn=defaultdict(list)
 for a in A:
     for k in AT.get(a['crop'],[]): gn[k].append([a['trait'],a['gene_label']])
+onceki=json.loads(OUT.read_text('utf-8')) if OUT.exists() else {}
+pb,gn=pb or onceki.get('pb',{}),gn or onceki.get('gn',{})
 OUT.write_text(json.dumps({'son':SON,'seg':keep,'pb':pb,'gn':gn},ensure_ascii=False,separators=(',',':')).replace('i\u0307','i'),encoding='utf-8')
 print('yazıldı:',OUT,OUT.stat().st_size)
