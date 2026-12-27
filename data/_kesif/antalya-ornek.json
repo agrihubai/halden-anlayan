@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-16",
+ "tarih": "2026-12-17",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/d729f065-9eb9-4997-8207-bdda0544a5a0_16.12.2026.pdf",
-  "PdfDate": "16.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/25a389d5-ed6b-4663-9631-2bbf98d91cbe_17.12.2026.pdf",
+  "PdfDate": "17.12.2026"
  },
  "satir": [
   {
@@ -74,8 +74,8 @@
    "v": "Dereotu",
    "u": "BAĞ",
    "lo": 10.0,
-   "hi": 20.0,
-   "avg": 15.0
+   "hi": 18.0,
+   "avg": 14.0
   },
   {
    "tur": "SEBZE",
@@ -130,8 +130,8 @@
    "v": "Havuç (Beypazarı)",
    "u": "KG",
    "lo": 20.0,
-   "hi": 45.0,
-   "avg": 32.5
+   "hi": 40.0,
+   "avg": 30.0
   },
   {
    "tur": "SEBZE",
@@ -250,24 +250,24 @@
    "v": "Marul (Düz)",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 65.0,
-   "avg": 47.5
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Kıvırcık)",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 65.0,
-   "avg": 47.5
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
    "v": "Maydanoz",
    "u": "BAĞ",
    "lo": 10.0,
-   "hi": 20.0,
-   "avg": 15.0
+   "hi": 18.0,
+   "avg": 14.0
   },
   {
    "tur": "SEBZE",
