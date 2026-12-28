@@ -1,5 +1,5 @@
 {
- "BultenTarihi": "2026-12-24T00:00:00",
+ "BultenTarihi": "2026-12-25T00:00:00",
  "HalFiyatListesi": [
   {
    "OrtalamaUcret": 125,
@@ -197,11 +197,11 @@
    "Gorsel": "a1d02a0a-985b-451c-9cbd-c4d3a0630e2f.jpg"
   },
   {
-   "OrtalamaUcret": 60,
+   "OrtalamaUcret": 65,
    "MalAdi": "BROKOLI",
    "Birim": "KG",
    "AsgariUcret": 40,
-   "AzamiUcret": 80,
+   "AzamiUcret": 90,
    "MalId": 58,
    "tarih": null,
    "HalTuru": 1,
