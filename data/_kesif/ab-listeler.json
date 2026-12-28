@@ -46,7 +46,12 @@
   "Ware potatoes, size that do not pass a square mesh of 35 mm x 35 mm but can pass a square mesh of 75 mm x 75 mm, in packages below 10 kg",
   "Water Melons"
  ],
- "productStages": [],
+ "productStages": [
+  "Ex-packaging station price",
+  "Farmgate price",
+  "Retail buying price",
+  "Retail selling price"
+ ],
  "varieties": [
   "Apples - All types and varieties",
   "Apples - Boskoop",
