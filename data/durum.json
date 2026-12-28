@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-27T19:52+00:00",
+ "guncelleme": "2026-12-28T01:19+00:00",
  "kaynaklar": {
   "kur": {
    "durum": "tamam",
    "kayit": 5371,
-   "sure_sn": 4
+   "sure_sn": 8
   },
   "izmir": {
    "durum": "tamam",
@@ -14,7 +14,7 @@
   "antalya": {
    "durum": "tamam",
    "kayit": 12593,
-   "sure_sn": 43
+   "sure_sn": 42
   },
   "gazipasa": {
    "durum": "hata",
@@ -34,17 +34,17 @@
   "mercamadrid": {
    "durum": "hata",
    "mesaj": "https://datos.madrid.es/api/3/action/package_show?id=300357-0-mercamadrid-volumen-precio: HTTP Error 403: Forbidden",
-   "sure_sn": 60
+   "sure_sn": 63
   },
   "hks": {
    "durum": "tamam",
-   "kayit": 1204642,
-   "sure_sn": 67
+   "kayit": 1205049,
+   "sure_sn": 54
   },
   "ispanya": {
    "durum": "tamam",
    "kayit": 61571,
-   "sure_sn": 123
+   "sure_sn": 318
   }
  }
 }

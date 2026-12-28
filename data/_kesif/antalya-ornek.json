@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-17",
+ "tarih": "2026-12-18",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/25a389d5-ed6b-4663-9631-2bbf98d91cbe_17.12.2026.pdf",
-  "PdfDate": "17.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/67d604cb-68cd-4af0-a6c2-2b3d79c457c2_18.12.2026.pdf",
+  "PdfDate": "18.12.2026"
  },
  "satir": [
   {
@@ -138,16 +138,16 @@
    "v": "Hıyar",
    "u": "KG",
    "lo": 50.0,
-   "hi": 100.0,
-   "avg": 75.0
+   "hi": 95.0,
+   "avg": 72.5
   },
   {
    "tur": "SEBZE",
    "v": "Hıyar (Silorpaket)",
    "u": "KG",
    "lo": 50.0,
-   "hi": 100.0,
-   "avg": 75.0
+   "hi": 95.0,
+   "avg": 72.5
   },
   {
    "tur": "SEBZE",
@@ -161,9 +161,9 @@
    "tur": "SEBZE",
    "v": "Kabak(Bal)",
    "u": "KG",
-   "lo": 10.0,
-   "hi": 20.0,
-   "avg": 15.0
+   "lo": 15.0,
+   "hi": 30.0,
+   "avg": 22.5
   },
   {
    "tur": "SEBZE",
@@ -242,24 +242,24 @@
    "v": "Marul (Aysberk)",
    "u": "ADET",
    "lo": 45.0,
-   "hi": 75.0,
-   "avg": 60.0
+   "hi": 70.0,
+   "avg": 57.5
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Düz)",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "hi": 55.0,
+   "avg": 42.5
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Kıvırcık)",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 60.0,
-   "avg": 45.0
+   "hi": 55.0,
+   "avg": 42.5
   },
   {
    "tur": "SEBZE",
@@ -346,8 +346,8 @@
    "v": "Roka",
    "u": "BAĞ",
    "lo": 18.0,
-   "hi": 35.0,
-   "avg": 26.5
+   "hi": 30.0,
+   "avg": 24.0
   },
   {
    "tur": "SEBZE",
@@ -474,8 +474,8 @@
    "v": "Çilek",
    "u": "KG",
    "lo": 150.0,
-   "hi": 325.0,
-   "avg": 237.5
+   "hi": 300.0,
+   "avg": 225.0
   },
   {
    "tur": "MEYVE",
