@@ -1,8 +1,9 @@
 {
- "tarih": "2026-12-19",
+ "tarih": "2026-12-21",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/f95819fc-8af7-45f4-9216-58fe5109d23c_19.12.2026.pdf",
-  "PdfDate": "19.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/1d1df950-c2d7-481d-bfb5-68910c38a9a0_21.12.2026.pdf",
+  "PdfDate": "21.12.2026",
+  "PdfDateEkran": "20.12.2026"
  },
  "satir": [
   {
@@ -138,8 +139,8 @@
    "v": "Hıyar",
    "u": "KG",
    "lo": 50.0,
-   "hi": 80.0,
-   "avg": 65.0
+   "hi": 75.0,
+   "avg": 62.5
   },
   {
    "tur": "SEBZE",
@@ -188,6 +189,14 @@
    "lo": 45.0,
    "hi": 100.0,
    "avg": 72.5
+  },
+  {
+   "tur": "SEBZE",
+   "v": "Kereviz",
+   "u": "KG",
+   "lo": 30.0,
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
@@ -305,9 +314,9 @@
    "tur": "SEBZE",
    "v": "Patlıcan",
    "u": "KG",
-   "lo": 50.0,
-   "hi": 130.0,
-   "avg": 90.0
+   "lo": 80.0,
+   "hi": 140.0,
+   "avg": 110.0
   },
   {
    "tur": "SEBZE",
@@ -522,8 +531,8 @@
    "v": "Muz (Yerli)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 73.0,
-   "avg": 56.5
+   "hi": 75.0,
+   "avg": 57.5
   },
   {
    "tur": "MEYVE",
@@ -564,6 +573,14 @@
    "lo": 350.0,
    "hi": 750.0,
    "avg": 550.0
+  },
+  {
+   "tur": "İTHAL",
+   "v": "Ahududu",
+   "u": "KG",
+   "lo": 1200.0,
+   "hi": 2500.0,
+   "avg": 1850.0
   },
   {
    "tur": "İTHAL",
@@ -634,8 +651,8 @@
    "v": "Muz (İthal)",
    "u": "KG",
    "lo": 95.0,
-   "hi": 145.0,
-   "avg": 120.0
+   "hi": 137.0,
+   "avg": 116.0
   },
   {
    "tur": "İTHAL",
