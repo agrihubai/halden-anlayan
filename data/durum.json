@@ -1,30 +1,30 @@
 {
- "guncelleme": "2026-12-31T06:45+00:00",
+ "guncelleme": "2026-12-31T17:19+00:00",
  "kaynaklar": {
   "kur": {
    "durum": "tamam",
-   "kayit": 5374,
-   "sure_sn": 2
+   "kayit": 5375,
+   "sure_sn": 5
   },
   "izmir": {
    "durum": "tamam",
-   "kayit": 28820,
-   "sure_sn": 13
+   "kayit": 28904,
+   "sure_sn": 15
   },
   "antalya": {
    "durum": "tamam",
-   "kayit": 12839,
-   "sure_sn": 57
+   "kayit": 12921,
+   "sure_sn": 51
   },
   "gazipasa": {
    "durum": "hata",
    "mesaj": "Gazipaşa: fiyat tablosu okunamadı (data/_kesif/gazipasa-hata.html)",
-   "sure_sn": 0
+   "sure_sn": 2
   },
   "atb": {
    "durum": "tamam",
    "kayit": 858,
-   "sure_sn": 3
+   "sure_sn": 2
   },
   "junta": {
    "durum": "tamam",
@@ -33,18 +33,18 @@
   },
   "mercamadrid": {
    "durum": "tamam",
-   "kayit": 131990,
-   "sure_sn": 750
+   "kayit": 149006,
+   "sure_sn": 133
   },
   "hks": {
    "durum": "tamam",
    "kayit": 1206473,
-   "sure_sn": 148
+   "sure_sn": 1240
   },
   "ispanya": {
    "durum": "tamam",
-   "kayit": 61571,
-   "sure_sn": 238
+   "kayit": 61622,
+   "sure_sn": 222
   }
  }
 }
