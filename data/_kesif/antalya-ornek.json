@@ -1,9 +1,9 @@
 {
- "tarih": "2026-12-21",
+ "tarih": "2026-12-22",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/1d1df950-c2d7-481d-bfb5-68910c38a9a0_21.12.2026.pdf",
-  "PdfDate": "21.12.2026",
-  "PdfDateEkran": "20.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/1c33d53d-b98e-4873-893b-39c7d1507cad_22.12.2026.pdf",
+  "PdfDate": "22.12.2026",
+  "PdfDateEkran": "21.12.2026"
  },
  "satir": [
   {
@@ -243,24 +243,24 @@
    "v": "Marul (Aysberk)",
    "u": "ADET",
    "lo": 45.0,
-   "hi": 70.0,
-   "avg": 57.5
+   "hi": 80.0,
+   "avg": 62.5
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Düz)",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 55.0,
-   "avg": 42.5
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
    "v": "Marul (Kıvırcık)",
    "u": "ADET",
    "lo": 30.0,
-   "hi": 55.0,
-   "avg": 42.5
+   "hi": 60.0,
+   "avg": 45.0
   },
   {
    "tur": "SEBZE",
@@ -378,9 +378,9 @@
    "tur": "SEBZE",
    "v": "Soğan (Yeşil)",
    "u": "KG",
-   "lo": 85.0,
-   "hi": 170.0,
-   "avg": 127.5
+   "lo": 100.0,
+   "hi": 200.0,
+   "avg": 150.0
   },
   {
    "tur": "SEBZE",
