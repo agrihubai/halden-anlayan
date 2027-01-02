@@ -1,9 +1,9 @@
 {
- "tarih": "2026-12-22",
+ "tarih": "2026-12-23",
  "kaynak": {
-  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/1c33d53d-b98e-4873-893b-39c7d1507cad_22.12.2026.pdf",
-  "PdfDate": "22.12.2026",
-  "PdfDateEkran": "21.12.2026"
+  "PdfUrl": "/Hal/Uploads/GunlukFiyatlar/afadb1b9-8981-4297-a4bc-9040d258947d_23.12.2026.pdf",
+  "PdfDate": "23.12.2026",
+  "PdfDateEkran": "22.12.2026"
  },
  "satir": [
   {
@@ -75,8 +75,8 @@
    "v": "Dereotu",
    "u": "BAĞ",
    "lo": 10.0,
-   "hi": 18.0,
-   "avg": 14.0
+   "hi": 20.0,
+   "avg": 15.0
   },
   {
    "tur": "SEBZE",
@@ -171,8 +171,8 @@
    "v": "Kabak (Sakız)",
    "u": "KG",
    "lo": 40.0,
-   "hi": 80.0,
-   "avg": 60.0
+   "hi": 75.0,
+   "avg": 57.5
   },
   {
    "tur": "SEBZE",
@@ -267,8 +267,8 @@
    "v": "Maydanoz",
    "u": "BAĞ",
    "lo": 10.0,
-   "hi": 18.0,
-   "avg": 14.0
+   "hi": 20.0,
+   "avg": 15.0
   },
   {
    "tur": "SEBZE",
@@ -347,8 +347,8 @@
    "v": "Roka",
    "u": "BAĞ",
    "lo": 18.0,
-   "hi": 30.0,
-   "avg": 24.0
+   "hi": 25.0,
+   "avg": 21.5
   },
   {
    "tur": "SEBZE",
