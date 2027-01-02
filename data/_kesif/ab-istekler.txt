@@ -8,12 +8,11 @@ https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?m
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Cucumbers&beginDate=26%2F10%2F2026&endDate=02%2F01%2F2027 -> 20
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Egg+Plants&beginDate=26%2F10%2F2026&endDate=02%2F01%2F2027 -> 10
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Peppers&beginDate=26%2F10%2F2026&endDate=02%2F01%2F2027 -> 10
-Tomatoes deneme 1: HTTP Error 429: Too Many Requests
-Tomatoes deneme 2: HTTP Error 429: Too Many Requests
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Tomatoes&beginDate=26%2F10%2F2026&endDate=02%2F01%2F2027 -> 66
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Apples&beginDate=26%2F10%2F2026&endDate=02%2F01%2F2027 -> 129
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Apples+for+processing&beginDate=06%2F09%2F2026&endDate=02%2F01%2F2027 -> 2
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Apricots&beginDate=29%2F06%2F2026&endDate=02%2F01%2F2027 -> 22
+Asparagus deneme 1: HTTP Error 429: Too Many Requests
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Asparagus&beginDate=11%2F05%2F2026&endDate=02%2F01%2F2027 -> 10
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Avocados&beginDate=26%2F10%2F2026&endDate=02%2F01%2F2027 -> 18
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Bananas&beginDate=26%2F10%2F2026&endDate=02%2F01%2F2027 -> 21
@@ -23,8 +22,6 @@ https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?m
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Cauliflowers&beginDate=26%2F10%2F2026&endDate=02%2F01%2F2027 -> 10
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Cherries&beginDate=29%2F06%2F2026&endDate=02%2F01%2F2027 -> 22
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Clementines&beginDate=07%2F09%2F2026&endDate=02%2F01%2F2027 -> 2
-Cultivated Mushrooms deneme 1: HTTP Error 429: Too Many Requests
-Cultivated Mushrooms deneme 2: HTTP Error 429: Too Many Requests
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Cultivated+Mushrooms&beginDate=26%2F10%2F2026&endDate=02%2F01%2F2027 -> 20
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Garlic&beginDate=26%2F10%2F2026&endDate=02%2F01%2F2027 -> 40
 https://api.tech.ec.europa.eu/agrifood/api/fruitAndVegetable/pricesSupplyChain?memberStateCodes=ES&products=Leeks&beginDate=26%2F10%2F2026&endDate=02%2F01%2F2027 -> 10
